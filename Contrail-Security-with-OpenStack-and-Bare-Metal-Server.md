@@ -17,8 +17,9 @@ Understanding and defining your environment is perhaps the most important task. 
 * Application: HR-HCM
 * Deployment: Development, Production
 * Site: USA, France 
-* Tier= web, app, db
+* Tier= web, app, db, AdminAccess
 
+![](https://github.com/fashaikh7/Images/blob/master/OpenStackandBMSwithIPtopology.png)
    
 
 
