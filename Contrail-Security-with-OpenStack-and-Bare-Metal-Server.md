@@ -5,14 +5,19 @@ This tutorial walks you through setting up Contrail Security with OpenStack and 
  - Ensure Contrail is "UP" and running with at least 2 computes, 1 BMS and 1 control node.
  - If not already done, please use the following procedure to bring up Contrail in release 5.0 with OpenStack Ocata.[Bringing up Contrail with release 5.0 Kolla Ocata
 ](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Kolla-Ocata)
- - Following is the instance yaml files used in this demo topology[instance.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/instances.yaml)
+ - Following is the instance yaml files used in this demo topology [instance.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/instances.yaml)
 
 # Demo Topology
 
 ![](https://github.com/fashaikh7/Images/blob/master/OpenstackTopologyBMS.png)
 
 # Modeling your application
-Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. We'll also have 
+Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP service which normally runs on a bare metal server. For this we'll create another tier tag called AdminAccess. To summarize we'll the following:
+
+* Application: HR-HCM
+* Deployment: Development, Production
+* Site: USA, France 
+* Tier= web, app, db
 
    
 
