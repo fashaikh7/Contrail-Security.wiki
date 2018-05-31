@@ -20,6 +20,18 @@ Understanding and defining your environment is perhaps the most important task. 
 * Tier= web, app, db, AdminAccess
 
 ![](https://github.com/fashaikh7/Images/blob/master/OpenStackandBMSwithIPtopology.png)
+
+# Create your tags
+Once we have defined our tags based on our application environment, next steps is to create global tags from the web-ui. 
+1. Go to Configure> Tags> Global tags> +
+2. Create the following tags
+* Application: HR-HCM
+* Deployment: Development, Production
+* Site: USA, France 
+* Tier= web, app, db, AdminAccess
+
+![](https://github.com/fashaikh7/Images/blob/master/Creating%20Tags.png)
+
    
 
 
