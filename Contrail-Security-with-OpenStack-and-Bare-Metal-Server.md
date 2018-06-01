@@ -39,5 +39,6 @@ Based on your application needs, we allow different tiers access by writing cont
 2. Create Application Policy Set (APS) and select application tag as "HR-HCM"
 ![](https://github.com/fashaikh7/Images/blob/master/Aplication%20Policy%20Set.png)
 3. Create service group to allow tcp, udp and icmp traffic for each tier.
+![](https://github.com/fashaikh7/Images/blob/master/ServiceGroups.png)
 
           
