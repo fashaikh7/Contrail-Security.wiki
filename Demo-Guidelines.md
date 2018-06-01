@@ -1,7 +1,7 @@
 #
 This page covers some demo tricks that you could follow.
 
-# 1) Setting analytic data and statistics to 2 hours instead of default 48 hours
+# Setting analytic data and statistics to 2 hours instead of default 48 hours
 Some demo or POC setups do not have enough host memory and hence at times collector would stop writing to Cassandra if a certain threshold is hit. In order to avoid such a scenario, you could follow the below steps:
 
 1. Log on to your analytic container
