@@ -139,5 +139,8 @@ There is lots of good information that can be gathered by applying filters and k
 2. Time range filter allows you gather historic data
 ![](https://github.com/fashaikh7/Images/blob/master/CapturingHistoricData.png)
 
+3. Filtering for your environment (site, deployment, tier etc)
+![](https://github.com/fashaikh7/Images/blob/master/FilteringForGranularity.png)
 
+4. 
           
