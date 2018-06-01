@@ -32,7 +32,12 @@ Once we have defined our tags based on our application environment, next steps i
 
 ![](https://github.com/fashaikh7/Images/blob/master/Creating%20Tags.png)
 
-   
+# Writing policies
+Based on your application needs, we allow different tiers access by writing contrail firewall policies. These policies can comprise of simple but powerful constructs like service and address groups. Service group is a group of protocol and ports where as address group is collection of common CIDR's. In an event of an update, users can change once and these groups naturally gets applied to all policies using these constructs. This makes managing policies much easier. We'll now create application policy set and write rules for our 3 tier application. 
 
+1. Go to Configure> Security> Global Policies> +
+2. Create Application Policy Set (APS) and select application tag as "HR-HCM"
+![](https://github.com/fashaikh7/Images/blob/master/Aplication%20Policy%20Set.png)
+3. Create service group to allow tcp, udp and icmp traffic for each tier.
 
           
