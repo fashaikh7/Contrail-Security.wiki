@@ -6,10 +6,13 @@ This tutorial walks you through setting up Contrail Security with OpenStack and 
  - If not already done, please use the following procedure to bring up Contrail in release 5.0 with OpenStack Ocata.[Bringing up Contrail with release 5.0 Kolla Ocata
 ](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Kolla-Ocata)
  - Following is the instance yaml files used in this demo topology [instance.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/instances.yaml)
+ - Create two OpenStack projects HR-DEV and HR-Prod. Set security group such that workloads are able to talk across projects.
 
 # Demo Topology
 
 ![](https://github.com/fashaikh7/Images/blob/master/OpenstackTopologyBMS.png)
+
+
 
 # Modeling your application
 Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP service which normally runs on a bare metal server. For this we'll create another tier tag called AdminAccess. To summarize we'll the following:
@@ -46,5 +49,11 @@ Based on your application needs, we allow different tiers access by writing cont
    - web <> AdminAccess
    - app <> AdminAccess
 ![](https://github.com/fashaikh7/Images/blob/master/Policies-1.png)
+
+# Association of tags to Contrail objects
+For the policies to take effect, last step is to associate tags to contrail objects. These can be attached at the project, virtual network or virtual machine interface (VMI) level. The hierarchy is such that more granular takes precedence. 
+1. Go to Infrastructure> Project settings> tags (*Select project HR-Dev)
+2. Assign Application, Site and Deployment tags as shown below
+![](https://github.com/fashaikh7/Images/blob/master/AssigningTagstoProjects.png) 
 
           
