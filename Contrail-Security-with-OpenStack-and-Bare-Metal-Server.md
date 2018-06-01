@@ -61,7 +61,7 @@ For the policies to take effect, last step is to associate tags to contrail obje
 
 ![](https://github.com/fashaikh7/Images/blob/master/Creating%20networks.png)
 
-6. Attached AdminAccess tag to bare metal server: Configure> Networking> Default-Project> Ports> * select vHost0
+6. Attach AdminAccess tag to bare metal server: Configure> Networking> Default-Project> Ports> * select vHost0
 
 ![](https://github.com/fashaikh7/Images/blob/master/BMS-TAG.png)
 
