@@ -40,5 +40,11 @@ Based on your application needs, we allow different tiers access by writing cont
 ![](https://github.com/fashaikh7/Images/blob/master/Aplication%20Policy%20Set.png)
 3. Create service group to allow tcp, udp and icmp traffic for each tier.
 ![](https://github.com/fashaikh7/Images/blob/master/ServiceGroups.png)
+4. Write the following policies
+   - web > app
+   - app > db
+   - web <> AdminAccess
+   - app <> AdminAccess
+![](https://github.com/fashaikh7/Images/blob/master/Policies-1.png)
 
           
