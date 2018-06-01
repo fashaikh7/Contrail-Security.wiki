@@ -127,6 +127,8 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 7. Traffic from web-dev can no longer access app-prod
 ![](https://github.com/fashaikh7/Images/blob/master/Visualization-5-deny.png)
 
+Note: Implicit deny means any traffic for which we don't a rule configured. 
+
 
 
 
