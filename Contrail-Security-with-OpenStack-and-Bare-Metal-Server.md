@@ -65,7 +65,7 @@ For the policies to take effect, last step is to associate tags to contrail obje
 Next we'll launch the 3 tier application to generate traffic. 
 1. Launch 3 VM's in each project 
 ![](https://github.com/fashaikh7/Images/blob/master/OpenStack-Projects-VMs.png)
-2. Install docker on each machine and launch the 3 tier application by following below steps:
+2. Install docker on each VM and launch the 3 tier application by following below steps:
 
 ### TIER-1
 
@@ -86,6 +86,12 @@ Proxy (NGINX)
     docker run -itd --name proxy --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
 
 Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
+
+# Enabling Security Policy Draft mode 
+In Contrail release 5.0, draft mode feature has been introduced which allows administrator to review a policy before if can be committed. By default this feature is disabled and can be enabled via the following:
+
+1. Go to Configure> Security> Security policy> Security Policy Draft (* check)
+![](https://github.com/fashaikh7/Images/blob/master/Enable-Draft-Mode.png)
 
 
 
