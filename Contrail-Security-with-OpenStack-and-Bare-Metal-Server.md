@@ -55,5 +55,9 @@ For the policies to take effect, last step is to associate tags to contrail obje
 1. Go to Infrastructure> Project settings> tags (*Select project HR-Dev)
 2. Assign Application, Site and Deployment tags as shown below
 ![](https://github.com/fashaikh7/Images/blob/master/AssigningTagstoProjects.png) 
+3. Repeat step #1-2 for project HR-Prod 
+4. Create IPAM for virtual network webvn, appvn and dbvn along with vDNS for each project
+5. Create virtual networks webvn, appvn and dbvn for each project (HR-Dev & HR-Prod) and assign appropiate tier tags. Assign same RT 65000:123 for all virtual networks to enable default allow all behavior.
+![](https://github.com/fashaikh7/Images/blob/master/Creating%20networks.png)
 
           
