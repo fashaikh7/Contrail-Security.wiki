@@ -19,18 +19,18 @@ Some demo or POC setups do not have enough host memory and hence at times collec
 For setups already in bad state and require you to cleanup /var, the following steps could be followed to recover
 1. Follow steps #1 above
 2. Stop collector container
-   docker stop analytics_collector_1
+    - docker stop analytics_collector_1
 3. Log on to analyticsdatabase_cassandra_1 container
-   docker exec -it analyticsdatabase_cassandra_1 bash
+    - docker exec -it analyticsdatabase_cassandra_1 bash
 4. Remove all data in "ContrailAnalyticsCql" and exit
-   cd /var/lib/cassandra/data/ContrailAnalyticsCql
-   rm -rf *
+    - cd /var/lib/cassandra/data/ContrailAnalyticsCql
+    - rm -rf *
 5. Start collector container
-   docker start analytics_collector_1
+    - docker start analytics_collector_1
 6. Restart analyticsdatabase_cassandra_1
-   docker restart analyticsdatabase_cassandra_1
+    - docker restart analyticsdatabase_cassandra_1
 7. Check disk space
-   df -h | grep /dev/mapper/
+    - df -h | grep /dev/mapper/
 
 
    
