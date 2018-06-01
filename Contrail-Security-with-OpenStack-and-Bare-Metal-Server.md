@@ -15,7 +15,7 @@ This tutorial walks you through setting up Contrail Security with OpenStack and 
 
 
 # Modeling your application
-Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP service which normally runs on a bare metal server. For this we'll create another tier tag called AdminAccess. To summarize we'll the following:
+Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP service which normally runs on a bare metal server. For this we'll create another tier tag called AdminAccess. To summarize:
 
 * Application: HR-HCM
 * Deployment: Development, Production
