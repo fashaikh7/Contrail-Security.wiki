@@ -61,6 +61,10 @@ For the policies to take effect, last step is to associate tags to contrail obje
 
 ![](https://github.com/fashaikh7/Images/blob/master/Creating%20networks.png)
 
+6. Attached AdminAccess tag to bare metal server: Configure> Networking> Default-Project> Ports> * select vHost0
+
+![](https://github.com/fashaikh7/Images/blob/master/BMS-TAG.png)
+
 # Launching workloads and generating traffic
 Next we'll launch the 3 tier application to generate traffic. 
 1. Launch 3 VM's in each project 
