@@ -103,7 +103,16 @@ Contrail security visualization relies on session statistics which by default ar
 1. Go to Configure> Forwarding Options> Edit
 2. Set "Session Export Rate/secs" to "-1"
 
-# Validation of traffic via Visualization
+# Validation of Traffic via Visualization
+Visualization is perhaps the most important pillar of Contrail Security. This gives detailed view of all traffic (tagged or untagged) on the cluster and helps administrators identify compliant and non-compliant flows. 
+
+1. Got to Monitor> Security> Traffic Groups> * Select "all-project"
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-1.png)
+
+2. Single click on the traffic arc gives protocol/ports along with policy name
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-2.png)
+
+3.  
 
 
 
