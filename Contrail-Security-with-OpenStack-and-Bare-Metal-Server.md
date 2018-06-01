@@ -136,11 +136,12 @@ There is lots of good information that can be gathered by applying filters and k
 1. Security Dashboard gives you top applications on your system along with allow/deny ACL hits and top VMI's
 ![](https://github.com/fashaikh7/Images/blob/master/SecurityDashboard.png)
 
-2. Time range filter allows you gather historic data
+2. Time range filter allows you to gather historic data
 ![](https://github.com/fashaikh7/Images/blob/master/CapturingHistoricData.png)
 
 3. Filtering for your environment (site, deployment, tier etc)
 ![](https://github.com/fashaikh7/Images/blob/master/FilteringForGranularity.png)
 
-4. 
+4. Getting end point statistics
+![](https://github.com/fashaikh7/Images/blob/master/EndpointStatistics.png)
           
