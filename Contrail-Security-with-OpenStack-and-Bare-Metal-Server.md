@@ -85,21 +85,8 @@ Proxy (NGINX)
 
     docker run -itd --name proxy --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
 
-Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to generate traffic:
-+++++++++++++++++++++++++++++++
-#/bin/bash
+Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to generate traffic [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
 
-echo web-dev to app-dev
-ping 3.3.3.3 -w 3
-ssh -o StrictHostKeyChecking=no -l cirros 3.3.3.3  "ssh cirros@4.4.4.3"
-
-echo web-dev to BMS
-ping 10.102.44.98 -w 3
-ssh -o StrictHostKeyChecking=no -l root 10.102.44.98 "pwd"
-
-echo web-dev to app-prod
-ping 6.6.6.3 -w 3
-+++++++++++++++++++++++++++++++
 
 
           
