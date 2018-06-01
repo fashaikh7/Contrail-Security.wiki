@@ -57,11 +57,32 @@ For the policies to take effect, last step is to associate tags to contrail obje
 ![](https://github.com/fashaikh7/Images/blob/master/AssigningTagstoProjects.png) 
 3. Repeat step #1-2 for project HR-Prod 
 4. Create IPAM for virtual network webvn, appvn and dbvn along with vDNS for each project
-5. Create virtual networks webvn, appvn and dbvn for each project (HR-Dev & HR-Prod) and assign appropiate tier tags. Assign same RT 65000:123 for all virtual networks to enable default allow all behavior.
+5. Create virtual networks webvn, appvn and dbvn for each project (HR-Dev & HR-Prod) and assign appropiate tier tags. Assign same RT 63000:123 for all virtual networks to enable default allow all behavior.
 
 ![](https://github.com/fashaikh7/Images/blob/master/Creating%20networks.png)
 
 # Launching workloads and generating traffic
+Next we'll launch the 3 tier application to generate traffic. 
+1. Launch 3 VM's in each project 
+![](https://github.com/fashaikh7/Images/blob/master/OpenStack-Projects-VMs.png)
+2. Install docker on each machine and launch the 3 tier application by following below steps:
 
+### TIER-1
+
+Database (MYSQL)
+
+    docker run -itd --name database --net=host -e MYSQL_ROOT_PASSWORD=secret -e MYSQL_DATABASE=redmine savvythru/three-tier-database
+
+### TIER-2
+
+Web (REDMINE)
+
+    docker run -itd --name web --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret savvythru/three-tier-frontend
+
+### TIER-3
+
+Proxy (NGINX)
+
+    docker run -itd --name proxy --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
 
           
