@@ -109,10 +109,22 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 1. Got to Monitor> Security> Traffic Groups> * Select "all-project"
 ![](https://github.com/fashaikh7/Images/blob/master/Visualization-1.png)
 
-2. Single click on the traffic arc gives protocol/ports along with policy name
+2. Single click on the traffic arc gives session type/port along with policy name
 ![](https://github.com/fashaikh7/Images/blob/master/Visualization-2.png)
 
-3.  
+3. Double click on the traffic arc gives local IP of the application
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-3.png)
+
+4. One can further drill down to find remote IP
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-4.png)
+
+5. Update policy by matching on deployment for web & app traffic
+![](https://github.com/fashaikh7/Images/blob/master/Policies-2.png)
+
+6. Re-run traffic [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
+
+7. Traffic from web-dev can no longer access app-prod
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-5-deny.png)
 
 
 
