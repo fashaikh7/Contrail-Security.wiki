@@ -130,7 +130,14 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 Note: Implicit deny means any traffic for which we don't a rule configured. 
 
 
+#Filtering and capturing relevant data
+There is lots of good information that can be gathered by applying filters and knowing where to get application data when you need it. Everything is very intuitive but in this section we'll show some snapshots.
 
+1. Security Dashboard gives you top applications on your system along with allow/deny ACL hits and top VMI's
+![](https://github.com/fashaikh7/Images/blob/master/SecurityDashboard.png)
+
+2. Time range filter allows you gather historic data
+![](https://github.com/fashaikh7/Images/blob/master/CapturingHistoricData.png)
 
 
           
