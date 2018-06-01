@@ -77,13 +77,13 @@ Database (MYSQL)
 
 Web (REDMINE)
 
-    docker run -itd --name web --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret savvythru/three-tier-frontend
+    docker run -itd --name app --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret savvythru/three-tier-frontend
 
 ### TIER-3
 
 Proxy (NGINX)
 
-    docker run -itd --name proxy --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
+    docker run -itd --name web --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
 
 Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
 
@@ -92,6 +92,12 @@ In Contrail release 5.0, draft mode feature has been introduced which allows adm
 
 1. Go to Configure> Security> Security policy> Security Policy Draft (* check)
 ![](https://github.com/fashaikh7/Images/blob/master/Enable-Draft-Mode.png)
+
+# Enable Session export rate
+Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
+
+1. Go to Configure> Forwarding Options> Edit
+2. set "Session Export Rate/secs" to "-1"
 
 
 
