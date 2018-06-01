@@ -93,11 +93,15 @@ In Contrail release 5.0, draft mode feature has been introduced which allows adm
 1. Go to Configure> Security> Security policy> Security Policy Draft (* check)
 ![](https://github.com/fashaikh7/Images/blob/master/Enable-Draft-Mode.png)
 
-# Enable Session export rate
+# Enable Session Export Rate
 Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
 
 1. Go to Configure> Forwarding Options> Edit
 2. set "Session Export Rate/secs" to "-1"
+
+# Validation of traffic via Visualization
+
+
 
 
 
