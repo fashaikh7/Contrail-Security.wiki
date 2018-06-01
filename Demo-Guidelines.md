@@ -5,15 +5,17 @@ This page covers some demo tricks that you could follow.
 Some demo or POC setups do not have enough host memory and hence at times collector would stop writing to Cassandra if a certain threshold is hit. In order to avoid such a scenario, you could follow the below steps:
 
 1. Log on to your analytic container
-   docker exec -it analytics_collector_1 bash
+    - docker exec -it analytics_collector_1 bash
 2. Edit the following parameters in your entrypoint.sh to either 2 or 10 hours. Save and exit from the container
-   [DEFAULT]
-   analytics_data_ttl=${ANALYTICS_DATA_TTL:-10}
-   analytics_statistics_ttl=${ANALYTICS_STATISTICS_TTL:-10}
+    - [DEFAULT]
+    - analytics_data_ttl=${ANALYTICS_DATA_TTL:-10}
+    - analytics_statistics_ttl=${ANALYTICS_STATISTICS_TTL:-10}
 3. Restart analytics_collector_1 container
-   docker stop analytics_collector_1
-   docker start analytics_collector_1
+    - docker stop analytics_collector_1
+    - docker start analytics_collector_1
 4. Validate that correct parameter is set in contrail-analytic-api.conf
+    - docker exec -it analytics_collector_1 bash
+    - vi /etc/contrail/contrail-analytic-api.conf
 
 ## Cleanup /var
 For setups already in bad state and require you to cleanup /var, the following steps could be followed to recover
