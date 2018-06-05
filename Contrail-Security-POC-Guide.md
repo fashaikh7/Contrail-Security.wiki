@@ -4,7 +4,7 @@
 2) [Kubernetes (nested mode) on OpenStack](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack)
 4) [Kubernetes (standalone mode)]()
 5) [Kubernetes, Openstack & Bare Metal Server(BMS)]()
-6) [Policy Draft Mode (BETA) & Security Dashboard]()
+6) [Policy Draft Mode(BETA) & Security Dashboard]()
 
 
 
