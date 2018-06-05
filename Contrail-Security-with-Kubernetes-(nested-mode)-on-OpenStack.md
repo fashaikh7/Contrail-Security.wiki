@@ -24,7 +24,6 @@ This tutorial walks you through setting up Contrail Security with kubernetes in 
 
    ![](https://github.com/fashaikh7/Images/blob/master/EnableSNAT.png)
 
-
 ## Step 2) Create Link Local Service for vRouter Agent
 
 ![](https://github.com/fashaikh7/Images/blob/master/Agent%20Link%20Local%20Address.png)
@@ -52,6 +51,14 @@ Use the following steps to install K8 on the master node:
 
     "kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650"
 
+13. mkdir -p $HOME/.kube
+14. sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+15. sudo chown $(id -u):$(id -g) $HOME/.kube/config
+16. #Put "sudo chown $(id -u):$(id -g) $HOME/.kube/config” in to bash
+    vi ~/.bashrc
+    add "sudo chown $(id -u):$(id -g) $HOME/.kube/config”
+    save/exit
+
 ## Step 5) Installing Kubernetes on Minion VM
 
 1. apt-get install -y curl;apt-get install -y apt-transport-https
@@ -71,7 +78,7 @@ Use the following steps to install K8 on the master node:
 ![](https://github.com/fashaikh7/Images/blob/master/K8MasterMinionnodesUP.png)
 
 
-
+## Step 6) 
 
 
 
