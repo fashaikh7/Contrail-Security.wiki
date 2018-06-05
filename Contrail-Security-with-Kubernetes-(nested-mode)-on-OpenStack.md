@@ -10,7 +10,7 @@ This tutorial walks you through setting up Contrail Security with kubernetes in 
 
 # Demo Topology
 
-![](https://github.com/fashaikh7/Images/blob/master/Contrail-Security-Demo-Topology.png)
+![](https://github.com/fashaikh7/Images/blob/master/KubernetesNestedModeTopology.png)
 
 
 ## Step 1) Bringing up Kubernetes Master and Minion Virtual Machines(VMs) on OpenStack
