@@ -54,11 +54,9 @@ Use the following steps to install K8 on the master node:
 13. mkdir -p $HOME/.kube
 14. sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
 15. sudo chown $(id -u):$(id -g) $HOME/.kube/config
-16. #Put "sudo chown $(id -u):$(id -g) $HOME/.kube/config” in to bash
-    
-    vi ~/.bashrc
+16. Put "sudo chown $(id -u):$(id -g) $HOME/.kube/config” in to bash
+
     add "sudo chown $(id -u):$(id -g) $HOME/.kube/config”
-    save/exit
 
 ## Step 5) Installing Kubernetes on Minion VM
 
