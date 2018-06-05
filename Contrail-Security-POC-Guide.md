@@ -6,7 +6,6 @@
 
 
 
-# List of use case which we can showcase in Contrail release 5.0.1
-4) Policy Based Encryption
-5) Policy Learn Mode
-6) 
+# Use Cases with Contrail release 5.0.1
+4) [Policy Based Encryption]()
+5) [Policy Learn Mode]()
