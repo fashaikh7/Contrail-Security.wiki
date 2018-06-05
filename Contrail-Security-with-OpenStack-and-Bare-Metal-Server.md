@@ -14,7 +14,7 @@ This tutorial walks you through setting up Contrail Security with OpenStack and 
 
 
 
-# Modeling your application
+# Step 1) Modeling your application
 Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP service which normally runs on a bare metal server. For this we'll create another tier tag called AdminAccess. To summarize:
 
 * Application: HR-HCM
@@ -24,7 +24,7 @@ Understanding and defining your environment is perhaps the most important task. 
 
 ![](https://github.com/fashaikh7/Images/blob/master/OpenStackandBMSwithIPtopology.png)
 
-# Create your tags
+# Step 2) Create your tags
 Once we have defined our tags based on our application environment, next steps is to create global tags from the web-ui. 
 1. Go to Configure> Tags> Global tags> +
 2. Create the following tags
@@ -35,7 +35,7 @@ Once we have defined our tags based on our application environment, next steps i
 
 ![](https://github.com/fashaikh7/Images/blob/master/Creating%20Tags.png)
 
-# Writing policies
+# Step 3) Writing policies
 Based on your application needs, we allow different tiers access by writing contrail firewall policies. These policies can comprise of simple but powerful constructs like service and address groups. Service group is a group of protocol and ports where as address group is collection of common CIDR's. In an event of an update, users can change once and these groups naturally gets applied to all policies using these constructs. This makes managing policies much easier. We'll now create application policy set and write rules for our 3 tier application. 
 
 1. Go to Configure> Security> Global Policies> +
@@ -50,7 +50,7 @@ Based on your application needs, we allow different tiers access by writing cont
    - app <> AdminAccess
 ![](https://github.com/fashaikh7/Images/blob/master/Policies-1.png)
 
-# Association of tags to Contrail objects
+# Step 4) Association of tags to Contrail objects
 For the policies to take effect, last step is to associate tags to contrail objects. These can be attached at the project, virtual network or virtual machine interface (VMI) level. The hierarchy is such that more granular takes precedence. 
 1. Go to Infrastructure> Project settings> tags (*Select project HR-Dev)
 2. Assign Application, Site and Deployment tags as shown below
@@ -65,7 +65,7 @@ For the policies to take effect, last step is to associate tags to contrail obje
 
 ![](https://github.com/fashaikh7/Images/blob/master/BMS-TAG.png)
 
-# Launching workloads and generating traffic
+# Step 5) Launching workloads and generating traffic
 Next we'll launch the 3 tier application to generate traffic. 
 1. Launch 3 VM's in each project 
 ![](https://github.com/fashaikh7/Images/blob/master/OpenStack-Projects-VMs.png)
@@ -91,20 +91,20 @@ Proxy (NGINX)
 
 Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
 
-# Enabling Security Policy Draft mode 
+# Step 6) Enabling Security Policy Draft mode 
 In Contrail release 5.0, draft mode feature has been introduced which allows administrator to review a policy before if can be committed. By default this feature is disabled and can be enabled via the following:
 
 1. Go to Configure> Security> Security policy> Security Policy Draft (* check)
 ![](https://github.com/fashaikh7/Images/blob/master/Enable-Draft-Mode.png)
 
-# Enable Session Export Rate
+# Step 7) Enable Session Export Rate
 Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
 
 1. Go to Configure> Forwarding Options> Edit
 2. Set "Session Export Rate/secs" to "-1"
 ![](https://github.com/fashaikh7/Images/blob/master/SetSessionExportRate.png)
 
-# Validation of Traffic via Visualization
+# Step 8) Validation of Traffic via Visualization
 Visualization is perhaps the most important pillar of Contrail Security. This gives detailed view of all traffic (tagged or untagged) on the cluster and helps administrators identify compliant and non-compliant flows. 
 
 1. Got to Monitor> Security> Traffic Groups> * Select "all-project"
@@ -130,7 +130,7 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 Note: Implicit deny means any traffic for which we don't a rule configured. 
 
 
-# Filtering and capturing relevant data
+# Step 9) Filtering and capturing relevant data
 There is lots of good information that can be gathered by applying filters and knowing where to get application data when you need it. Everything is very intuitive but in this section we'll show some snapshots.
 
 1. Security Dashboard gives you top applications on your system along with allow/deny ACL hits and top VMI's
