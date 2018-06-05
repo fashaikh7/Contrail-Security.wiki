@@ -20,6 +20,7 @@ This tutorial walks you through setting up Contrail Security with kubernetes in 
    wget http://10.87.129.3/pxe/Standard/dpdkvm/vin/x-traffic1.qcow2
    Note: We can use any Ubuntu 16.04.1 LTS
 3. Enable SNAT feature to provide these VM's access to the internet
+
    ![](https://github.com/fashaikh7/Images/blob/master/EnableSNAT.png)
 
 
@@ -46,7 +47,8 @@ Use the following steps to install K8 on the master node:
 9. sudo sysctl -w net.bridge.bridge-nf-call-iptables=1
 10. sudo systemctl stop firewalld; sudo systemctl disable firewalld
 11. kubeadm init
-12. Once "kubeadm init" completes, copy the output which would like below:
+12. Once "kubeadm init" completes, copy the output which would be like below:
+
     "kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650"
 
 ## Step 5) Installing Kubernetes on Minion VM
@@ -60,10 +62,19 @@ Use the following steps to install K8 on the master node:
 7. sudo systemctl stop firewalld; sudo systemctl disable firewalld
 8. kubeadm init
 9. Execute the output from Step5).12
-   kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650
+   
+   "kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650"
 
 ## Validate Kubernetes Cluster is "UP"
+
 ![](https://github.com/fashaikh7/Images/blob/master/K8MasterMinionnodesUP.png)
+
+
+
+
+
+
+
 
 
 
