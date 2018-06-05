@@ -18,6 +18,7 @@ This tutorial walks you through setting up Contrail Security with kubernetes in 
 1. Create "kube-net" under project "Kube"
 2. Launch 2 VM's in this network using the following VM image
    wget http://10.87.129.3/pxe/Standard/dpdkvm/vin/x-traffic1.qcow2
+   
    Note: We can use any Ubuntu 16.04.1 LTS
 3. Enable SNAT feature to provide these VM's access to the internet
 
