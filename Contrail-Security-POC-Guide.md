@@ -13,4 +13,4 @@
 6) [Policy Learn Mode]()
 7) [vSRX/cSRX, SDSN Integration]()
 
-* Provisioning of cluster done with Contrail release 5.0
+* Guide demonstrate provisioning of cluster done with Contrail release 5.0
