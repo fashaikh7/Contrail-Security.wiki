@@ -128,11 +128,11 @@ Next we'll launch the 3 tier application to generate traffic
 ## Step 8) Validate 3 tier-app by accessing web front-end
 1. Get the service IP of the web front-end
 
-[](https://github.com/fashaikh7/Images/blob/master/ServiceIP.png)
+![](https://github.com/fashaikh7/Images/blob/master/ServiceIP.png)
 
 2. Access the web page with the service IP
 
-[](https://github.com/fashaikh7/Images/blob/master/redmine-front-end.png)
+![](https://github.com/fashaikh7/Images/blob/master/redmine-front-end.png)
 
 
 ## Step 9) Enable Session Export Rate
