@@ -1,5 +1,5 @@
 These POC guides are meant to help show case contrail security use cases and it's features. All these guides cover the fundamental building blocks:
- 1) Application modeling
+ 1) Modeling the application
  2) Creating tags
  3) Writing policies
  4) Applying tags
