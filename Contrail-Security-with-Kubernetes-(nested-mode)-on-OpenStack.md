@@ -1,5 +1,7 @@
 # 
-This tutorial walks you through setting up Contrail Security with kubernetes(nested mode) in Contrail release 5.0. This procedure follows a specific demo topology and it's encouraged to use same or similar topology to effectively show case Contrail Security. Modeling of application, creation of tags and security policies is picked as an example to provide the most sought out use case. However users can edit names and policies of their choosing.
+This tutorial walks you through setting up Contrail Security with kubernetes(nested mode) in Contrail release 5.0. This procedure follows a specific demo topology and it's encouraged to use same or similar topology to effectively show case Contrail Security. Modeling of application, creation of tags and security policies is picked as an example to provide the most sought out use case. However users can edit names and policies of their choosing. 
+
+Note: In this use case, user will create tags and policies via kubernetes yaml files. The label constructs in kubernetes will be converted to contrail tags by kube-manager.
 
 # Prerequisite
  - Ensure Contrail is "UP" and running with at least 2 computes and 1 control node.
@@ -122,8 +124,8 @@ Next we'll launch the 3 tier application to generate traffic
 
    kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
 
-
 ![](https://github.com/fashaikh7/Images/blob/master/K8NetPol.png)
+
 
 ## Step 8) Validate 3 tier-app by accessing web front-end
 1. Get the service IP of the web front-end
@@ -140,35 +142,27 @@ Contrail security visualization relies on session statistics which by default ar
 
 1. Go to Configure> Forwarding Options> Edit
 2. Set "Session Export Rate/secs" to "-1"
+
 ![](https://github.com/fashaikh7/Images/blob/master/SetSessionExportRate.png)
+
 
 ## Step 10) Validation of Traffic via Visualization
 Visualization is perhaps the most important pillar of Contrail Security. This gives detailed view of all traffic (tagged or untagged) on the cluster and helps administrators identify compliant and non-compliant flows. 
 
-1. Got to Monitor> Security> Traffic Groups> * Select "all-project"
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-1.png)
+1. Got to Monitor> Security> Traffic Groups> * Select "Kube"
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-1.png)
 
 2. Single click on the traffic arc gives session type/port along with policy name
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-2.png)
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-2.png)
 
 3. Double click on the traffic arc gives local IP of the application
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-3.png)
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-3.png)
 
 4. One can further drill down to find remote IP
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-4.png)
-
-5. Update policy by matching on deployment for web & app traffic
-![](https://github.com/fashaikh7/Images/blob/master/Policies-2.png)
-
-6. Re-run traffic [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
-
-7. Traffic from web-dev can no longer access app-prod
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-5-deny.png)
-
-Note: Implicit deny means any traffic for which we don't a rule configured. 
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-4.png)
 
 
-## Step 9) Filtering and capturing relevant data
+## Step 11) Filtering and capturing relevant data
 There is lots of good information that can be gathered by applying filters and knowing where to get application data when you need it. Everything is very intuitive but in this section we'll show some snapshots.
 
 1. Security Dashboard gives you top applications on your system along with allow/deny ACL hits and top VMI's
