@@ -1,5 +1,5 @@
 # 
-This tutorial walks you through setting up Contrail Security with Kubernetes, OpenStack and BMS in Contrail release 5.0. This procedure follows a specific demo topology and it's encouraged to use same or similar topology to effectively show case Contrail Security. Modeling of application, creation of tags and security policies is picked as an example to provide the most sought out use case. However users can edit names and policies of their choosing.
+This tutorial walks you through setting up Contrail Security with Kubernetes (standalone mode), OpenStack and BMS in Contrail release 5.0. This procedure follows a specific demo topology and it's encouraged to use same or similar topology to effectively show case Contrail Security. Modeling of application, creation of tags and security policies is picked as an example to provide the most sought out use case. However users can edit names and policies of their choosing.
 
 # Prerequisite
  - Ensure Contrail is "UP" and running with at least 4 computes, 1 BMS and 1 control node.
