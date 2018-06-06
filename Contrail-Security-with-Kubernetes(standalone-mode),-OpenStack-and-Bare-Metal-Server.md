@@ -10,7 +10,7 @@ This tutorial walks you through setting up Contrail Security with Kubernetes (st
 
 # Demo Topology
 
-![](https://github.com/fashaikh7/Images/blob/master/OpenstackTopologyBMS.png)
+![](https://github.com/fashaikh7/Images/blob/master/Topology-all-1.png)
 
 
 
@@ -33,7 +33,7 @@ Once we have defined our tags based on our application environment, next steps i
 * Site: USA, France 
 * Tier= web, app, db, AdminAccess
 
-![](https://github.com/fashaikh7/Images/blob/master/Creating%20Tags.png)
+![](https://github.com/fashaikh7/Images/blob/master/Topology-all-2.png)
 
 ## Step 3) Writing policies
 Based on your application needs, we allow different tiers access by writing contrail firewall policies. These policies can comprise of simple but powerful constructs like service and address groups. Service group is a group of protocol and ports where as address group is collection of common CIDR's. In an event of an update, users can change once and these groups naturally gets applied to all policies using these constructs. This makes managing policies much easier. We'll now create application policy set and write rules for our 3 tier application. 
