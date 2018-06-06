@@ -1,4 +1,4 @@
-These POC guides are meant to help show case contrail security use cases and it's features. All these guides cover the 
+These POC guides are meant to help show case contrail security use cases and it's features. All these guides cover the fundamental building blocks:
  - Modeling application
  - Creating tags
  - Writing policies
