@@ -117,30 +117,31 @@ Next we'll launch the 3 tier application to generate traffic
 
 2. Apply policies such that web>app & app>db 
 
-   kubectl create -f [webtoapp](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
+   kubectl create -f [webtoapp.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
 
-   kubectl create -f [apptodb](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
+   kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
 
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8NetPol.png)
 
+## Step 8) Validate 3 tier-app by accessing web front-end
+1. Get the service IP of the web front-end
+
+[](https://github.com/fashaikh7/Images/blob/master/ServiceIP.png)
+
+2. Access the web page with the service IP
+
+[](https://github.com/fashaikh7/Images/blob/master/redmine-front-end.png)
 
 
-
-## Step 6) Enabling Security Policy Draft mode 
-In Contrail release 5.0, draft mode feature has been introduced which allows administrator to review a policy before if can be committed. By default this feature is disabled and can be enabled via the following:
-
-1. Go to Configure> Security> Security policy> Security Policy Draft (* check)
-![](https://github.com/fashaikh7/Images/blob/master/Enable-Draft-Mode.png)
-
-## Step 7) Enable Session Export Rate
+## Step 9) Enable Session Export Rate
 Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
 
 1. Go to Configure> Forwarding Options> Edit
 2. Set "Session Export Rate/secs" to "-1"
 ![](https://github.com/fashaikh7/Images/blob/master/SetSessionExportRate.png)
 
-## Step 8) Validation of Traffic via Visualization
+## Step 10) Validation of Traffic via Visualization
 Visualization is perhaps the most important pillar of Contrail Security. This gives detailed view of all traffic (tagged or untagged) on the cluster and helps administrators identify compliant and non-compliant flows. 
 
 1. Got to Monitor> Security> Traffic Groups> * Select "all-project"
