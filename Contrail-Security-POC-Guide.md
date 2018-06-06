@@ -5,7 +5,7 @@ These POC guides are meant to help show case contrail security use cases and it'
  4) Applying tags
  5) Visualization
 
-Note: We'll be using a 3 tier app namely web, app & db as an example to show case intent based Contrail firewall security policies.
+Note: We'll be using a 3 tier app namely web, app & db as an example to show case how intent based Contrail firewall policies can be applied in different uses cases.
 
 ## Use Cases with Contrail release 4.1
 1) [OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)*
