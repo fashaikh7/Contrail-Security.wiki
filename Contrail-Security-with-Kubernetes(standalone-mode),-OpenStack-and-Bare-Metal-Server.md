@@ -22,7 +22,7 @@ Understanding and defining your environment is perhaps the most important task. 
 * Site: USA, France, China 
 * Tier= web, app, db, AdminAccess
 
-![](https://github.com/fashaikh7/Images/blob/master/Topology-all-1.png)
+![](https://github.com/fashaikh7/Images/blob/master/Topology-all-2.png)
 
 ## Step 2) Create your tags
 Once we have defined our tags based on our application environment, next steps is to create global tags from the web-ui. 
