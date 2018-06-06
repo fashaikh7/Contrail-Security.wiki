@@ -102,7 +102,7 @@ Use the following steps to install K8 on the master node:
 ![](https://github.com/fashaikh7/Images/blob/master/K8and%20ContrailUP.png)
 
 
-## Step 7) Launching a 3 tier App
+## Step 7) Launching a 3 tier App and apply policies
 Next we'll launch the 3 tier application to generate traffic 
 
 1. From the Kubernetes master execute the following commands to bring up web, app and db
@@ -113,7 +113,16 @@ Next we'll launch the 3 tier application to generate traffic
 
    kubectl create -f [database-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/database-tier/database-tier-1.yaml)
 
+![](https://github.com/fashaikh7/Images/blob/master/K8PodRunning.png)
 
+2. Apply policies such that web>app & app>db 
+
+   kubectl create -f [webtoapp](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
+
+   kubectl create -f [apptodb](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
+
+
+![](https://github.com/fashaikh7/Images/blob/master/K8NetPol.png)
 
 
 
