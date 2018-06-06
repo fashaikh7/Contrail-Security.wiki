@@ -126,6 +126,9 @@ Next we'll launch the 3 tier application to generate traffic
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8NetPol.png)
 
+3. Validate policies on Contrail web-ui
+
+![](https://github.com/fashaikh7/Images/blob/master/PoliciesOnContrail.png)
 
 ## Step 8) Validate 3 tier-app by accessing web front-end
 1. Get the service IP of the web front-end
