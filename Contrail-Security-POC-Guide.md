@@ -8,7 +8,7 @@ These POC guides are meant to help show case contrail security use cases and it'
 Note: We'll be using a 3 tier app namely web, app & db as an example to show case intent based Contrail firewall security policies.
 
 ## Use Cases with Contrail release 4.1
-1) [OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)**
+1) [OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)*
 
 ## Use Cases with Contrail release 5.0
 2) [Kubernetes (nested mode) on OpenStack](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack)
@@ -21,4 +21,6 @@ Note: We'll be using a 3 tier app namely web, app & db as an example to show cas
 6) [Policy Learn Mode]()
 7) [vSRX/cSRX, SDSN Integration]()
 
-** Guide demonstrate provisioning of cluster done with Contrail release 5.0
+
+
+* Guide demonstrate provisioning of cluster done with Contrail release 5.0
