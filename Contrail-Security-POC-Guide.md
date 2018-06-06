@@ -1,9 +1,10 @@
 These POC guides are meant to help show case contrail security use cases and it's features. All these guides cover the fundamental building blocks:
- - Application modeling
- - Creating tags
- - Writing policies
- - Applying tags
- - Visualization
+ 1) Application modeling
+ 2) Creating tags
+ 3) Writing policies
+ 4) Applying tags
+ 5) Visualization
+Note: We'll be using a 3 tier app namely web, app & db as an example to show case intent based Contrail firewall security policies.
 
 ## Use Cases with Contrail release 4.1
 1) [OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)**
