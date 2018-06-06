@@ -86,7 +86,9 @@ Use the following steps to install K8 on the master node:
    wget https://raw.githubusercontent.com/Juniper/contrail-container builder/master/kubernetes/sample_config_files/common.env.sample.nested_mode
 
 3. cp kubernetes/sample_config_files/common.env.sample.nested_mode common.env 
-4. Edit common.env based on your IP's
+4. Edit common.env based on your IP's. Make you change the project name to "Kube" as shown below
+   # Contrail Virtual Network to which this nested cluster belongs to.
+KUBERNETES_CLUSTER_NETWORK="{'domain': 'default-domain', 'project': 'Kube', 'name': 'kube-net'}"
 5. Generate the yaml file as following in your shell:
    
    cd <your contrail-container-build-repo>/kubernetes/manifests
