@@ -12,7 +12,7 @@ Note: We'll be using a 3 tier app namely web, app & db as an example to show cas
 
 ## Use Cases with Contrail release 5.0
 2) [Contrail Security with Kubernetes (nested mode) on OpenStack](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack)
-3) [Contrail Security with Kubernetes(standalone mode), Openstack & Bare Metal Server (BMS)]()
+3) [Contrail Security with Kubernetes(standalone mode), Openstack & Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
 4) [Policy Draft Mode(BETA) & Security Dashboard]()
 
 
