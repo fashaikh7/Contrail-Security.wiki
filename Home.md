@@ -2,4 +2,6 @@
 
 [Contrail Security Demo Videos](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Demo-Videos)
 
+[Contrail Security Architecture and Implementation](https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.md)
+
 [Demo Guide Lines](https://github.com/fashaikh7/Contrail-Security/wiki/Demo-Guidelines)
