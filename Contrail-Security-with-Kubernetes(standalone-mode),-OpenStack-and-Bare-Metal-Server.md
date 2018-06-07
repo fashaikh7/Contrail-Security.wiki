@@ -2,11 +2,12 @@
 This tutorial walks you through setting up Contrail Security with Kubernetes (standalone mode), OpenStack and BMS in Contrail release 5.0. This procedure follows a specific demo topology and it's encouraged to use same or similar topology to effectively show case Contrail Security. Modeling of application, creation of tags and security policies is picked as an example to provide the most sought out use case. However users can edit names and policies of their choosing.
 
 # Prerequisite
- - Ensure Contrail is "UP" and running with at least 4 computes, 1 BMS and 1 control node.
- - If not already done, please use the following procedure to bring up Contrail in release 5.0 with OpenStack Ocata.[Bringing up Contrail with release 5.0 Kolla Ocata
+1. Ensure Contrail is "UP" and running with at least 2 nova computes, 1 BMS, 1 master, 1 minion and 1 control node.
+2. If not already done, please use the following procedure to bring up Contrail in release 5.0 with OpenStack Ocata.[Bringing up Contrail with release 5.0 Kolla Ocata
 ](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Kolla-Ocata)
- - Following is the instance yaml files used in this demo topology [instance.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/instances.yaml)
- - Create two OpenStack projects HR-DEV, HR-Prod & Kube. Set security group such that workloads are able to talk across projects.
+3. To install Contrail CNI on K8 (https://github.com/Juniper/contrail-controller/wiki/Installing-Contrail-CNI-on-Kubernetes)
+4. [K8 instance.yaml example] (https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/K8-instance.yaml)
+5. Create two OpenStack projects HR-DEV, HR-Prod & Kube. Set security group such that workloads are able to talk across projects.
 
 # Demo Topology
 
