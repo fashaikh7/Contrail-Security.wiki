@@ -17,7 +17,7 @@ Note: We'll be using a 3 tier app namely web, app & db as an example to show cas
 
     Use Case: Visualization, K8’s nested mode, K8’s network policy integration
 
-3) [Contrail Security with Kubernetes(standalone mode), Openstack & Bare Metal Server (BMS) - Under Construction](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
+3) [Contrail Security with Kubernetes(standalone mode), Openstack & Bare Metal Server (BMS) - **Under Construction**](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
 
     Use Case: Visualization, K8’s standalone mode, K8’s network policy integration, BMS
 
