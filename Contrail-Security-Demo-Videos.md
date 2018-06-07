@@ -5,13 +5,10 @@ This page cover demo videos for Contrail Security
 
    [Use Case: Multi–Cloud, Visualization, OpenStack, BMS, VR-VR encryption, Policy Generation, SDSN integration](https://www.youtube.com/watch?v=G9xCphTwt3U&feature=youtu.be)
    
-   link: https://www.youtube.com/watch?v=G9xCphTwt3U&feature=youtu.be
-
 **2) Network Field Day (NFD) ‘18 - **
 
-   Use Case: Visualization, OpenStack, K8’s stand-alone mode, K8’s network policy integration
+   [Use Case: Visualization, OpenStack, K8’s stand-alone mode, K8’s network policy integration]( link: https://vimeo.com/252899751)
 
-   link: https://vimeo.com/252899751
 
 **3) KubeCon ’17 (with audio) - **
 
@@ -19,9 +16,7 @@ This page cover demo videos for Contrail Security
 
 **4) ONUG '17 - **
 
-   Use Case: Multi–Cloud, Visualization, OpenStack, BMS
-
-   Link: https://vimeo.com/243457695
+   [Use Case: Multi–Cloud, Visualization, OpenStack, BMS](https://vimeo.com/243457695)
 
 **5) Contrail Security ‘17 -**
    
