@@ -7,7 +7,7 @@ This page cover demo videos for Contrail Security
    
 **2) Network Field Day (NFD) ‘18 - **
 
-   [Use Case: Visualization, OpenStack, K8’s stand-alone mode, K8’s network policy integration]( link: https://vimeo.com/252899751)
+   [Use Case: Visualization, OpenStack, K8’s stand-alone mode, K8’s network policy integration](https://vimeo.com/252899751)
 
 
 **3) KubeCon ’17 (with audio) - **
