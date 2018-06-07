@@ -12,7 +12,7 @@ This page cover demo videos for Contrail Security
 
 **3) KubeCon ’17 (with audio) -**
 
-   Use Case: Visualization, OpenStack, K8’s stand-alone mode, K8’s network policy integration
+   [Use Case: Visualization, OpenStack, K8’s stand-alone mode, K8’s network policy integration](https://youtu.be/5ZEYZkIWd68)
 
 **4) ONUG '17 -**
 
