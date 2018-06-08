@@ -51,6 +51,11 @@ Once we have identified our tags based on our application environment, next step
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8PodRunning.png)
 
+Tags created on Contrail:
+![web,app,db,db-bms](https://github.com/fashaikh7/Images/blob/master/tags-web-app-db.png)
+![site](https://github.com/fashaikh7/Images/blob/master/tags-site.png)
+![Application](https://github.com/fashaikh7/Images/blob/master/tag-appHR.png)
+
 2. Apply policies such that web>app, app>db, app>db-bms & web>db-bms
 
    kubectl create -f [webtoapp.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
@@ -63,6 +68,10 @@ Once we have identified our tags based on our application environment, next step
 
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8-policiesall-1.png)
+
+Policies created on Contrail:
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-Policies-on-Contrail.png)
 
 ## Step 3) Association of tags to OpenStack environment
 Since Kubernetes does not have visibility nor manages OpenStack environment, we will need to apply the tags created to OpenStack environment.
@@ -81,7 +90,7 @@ Since Kubernetes does not have visibility nor manages OpenStack environment, we 
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8-BMS-attachtags.png)
 
-## Step 5) Launching workloads and generating traffic
+## Step 4) Launching workloads and generating traffic
 Next we'll launch the 3 tier application to generate traffic. 
 1. Launch 3 VM's in each project 
 
@@ -109,14 +118,14 @@ Proxy (NGINX)
 
 Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
 
+## Step 5) Validate 3 tier-app by accessing web front-end
+1. Get the service IP of the web front-end
 
+![](https://github.com/fashaikh7/Images/blob/master/ServiceIP.png)
 
+2. Access the web page with the service IP
 
-
-
-
-
-
+![](https://github.com/fashaikh7/Images/blob/master/redmine-front-end.png)
 
 
 ## Step 6) Enabling Security Policy Draft mode 
@@ -135,27 +144,17 @@ Contrail security visualization relies on session statistics which by default ar
 ## Step 8) Validation of Traffic via Visualization
 Visualization is perhaps the most important pillar of Contrail Security. This gives detailed view of all traffic (tagged or untagged) on the cluster and helps administrators identify compliant and non-compliant flows. 
 
-1. Got to Monitor> Security> Traffic Groups> * Select "all-project"
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-1.png)
+1. Got to Monitor> Security> Traffic Groups> * Select "Kube"
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-1.png)
 
 2. Single click on the traffic arc gives session type/port along with policy name
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-2.png)
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-2.png)
 
 3. Double click on the traffic arc gives local IP of the application
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-3.png)
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-3.png)
 
 4. One can further drill down to find remote IP
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-4.png)
-
-5. Update policy by matching on deployment for web & app traffic
-![](https://github.com/fashaikh7/Images/blob/master/Policies-2.png)
-
-6. Re-run traffic [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
-
-7. Traffic from web-dev can no longer access app-prod
-![](https://github.com/fashaikh7/Images/blob/master/Visualization-5-deny.png)
-
-Note: Implicit deny means any traffic for which we don't a rule configured. 
+![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-4.png)
 
 
 ## Step 9) Filtering and capturing relevant data
