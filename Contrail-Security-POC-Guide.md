@@ -11,7 +11,7 @@ Note: We'll be using a 3 tier app namely web, app & db as an example to show cas
 Contrail Security was GA'ed in release 4.1. It is recommended to use latest Contrail release (5.0) for all future demos, POCs and deployments.
 
 ## Contrail release 5.0
-1) [Contrail Security with OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)*
+1) [Contrail Security with OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)
 
     Use Case: Visualization, OpenStack, BMS
 
@@ -32,6 +32,3 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 6) [Policy Learn Mode]()
 7) [vSRX/cSRX, SDSN Integration]()
 
-
-
-* Guide demonstrate provisioning of cluster done with Contrail release 5.0
