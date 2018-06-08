@@ -19,7 +19,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
     Use Case: Visualization, K8’s nested mode, K8’s network policy integration
 
-3) [Contrail Security with Kubernetes(standalone mode), Openstack & Bare Metal Server (BMS) - **Under Construction**](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
+3) [Contrail Security with Kubernetes(standalone mode), Openstack & Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
 
     Use Case: Visualization, K8’s standalone mode, K8’s network policy integration, BMS
 
