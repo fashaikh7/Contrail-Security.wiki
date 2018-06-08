@@ -64,6 +64,49 @@ Once we have identified our tags based on our application environment, next step
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8-policiesall-1.png)
 
+## Step 3) Association of tags to OpenStack environment
+Since Kubernetes does not have visibility nor manages OpenStack environment, we will need to apply the tags created to OpenStack environment.
+
+1. Go to Infrastructure> Project settings> tags (*Select project HR-Dev)
+2. Assign Application, Site and Deployment tags as shown below
+![](https://github.com/fashaikh7/Images/blob/master/HR-DEV.png) 
+3. Repeat step #1-2 for project HR-Prod 
+![](https://github.com/fashaikh7/Images/blob/master/HR-Prod.png)
+4. Create IPAM for virtual network webvn, appvn and dbvn along with vDNS for each project
+5. Create virtual networks webvn, appvn and dbvn for each project (HR-Dev & HR-Prod) and assign appropiate tier tags. Assign same RT 63000:123 for all virtual networks to enable default allow all behavior.
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-networks-OpenStack.png)
+
+6. Attach db-bms tag to bare metal server: Configure> Networking> Default-Project> Ports> * select vHost0
+
+![](https://github.com/fashaikh7/Images/blob/master/BMS-TAG.png)
+
+## Step 5) Launching workloads and generating traffic
+Next we'll launch the 3 tier application to generate traffic. 
+1. Launch 3 VM's in each project 
+![](https://github.com/fashaikh7/Images/blob/master/OpenStack-Projects-VMs.png)
+2. Install docker on each VM and launch the 3 tier application by following below steps:
+
+### TIER-1
+
+Database (MYSQL)
+
+    docker run -itd --name database --net=host -e MYSQL_ROOT_PASSWORD=secret -e MYSQL_DATABASE=redmine savvythru/three-tier-database
+
+### TIER-2
+
+Web (REDMINE)
+
+    docker run -itd --name app --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret savvythru/three-tier-frontend
+
+### TIER-3
+
+Proxy (NGINX)
+
+    docker run -itd --name web --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
+
+Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
+
 
 
 
