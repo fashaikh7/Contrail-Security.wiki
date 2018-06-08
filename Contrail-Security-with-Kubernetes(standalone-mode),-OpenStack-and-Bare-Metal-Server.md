@@ -8,22 +8,43 @@ This tutorial walks you through setting up Contrail Security with Kubernetes (st
 3. To install Contrail CNI on K8 (https://github.com/Juniper/contrail-controller/wiki/Installing-Contrail-CNI-on-Kubernetes)
 4. [K8 instance.yaml example](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/K8-instance.yaml)
 5. Create two OpenStack projects HR-DEV, HR-Prod & Kube. Set security group such that workloads are able to talk across projects.
+6. To ensure connectivity across all networks, we'll use RT 65000:100 for all networks along with fabric-ip.
 
 # Demo Topology
 
-![](https://github.com/fashaikh7/Images/blob/master/Topology-all-1.png)
+![](https://github.com/fashaikh7/Images/blob/master/K8-Topology-1.png)
 
+# Intent
+Our intention in this use case is to ensure that web>app>db across different environments namely OpenStack and Kubernetes. 
 
+![](https://github.com/fashaikh7/Images/blob/master/K8-Intent-1.png)
+
+## Match on site
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-match-site-1.png)
+
+## Match on site and deployment
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-match-site-deployment-1.png)
+
+ 
 
 ## Step 1) Modeling your application
-Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP service which normally runs on a bare metal server. For this we'll create another tier tag called AdminAccess. To summarize:
+Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP DB service which normally runs on a bare metal server. For this we'll create another tier tag called db-bms. To summarize:
 
 * Application: HR-HCM
-* Deployment: Development, Production
+* Deployment: development, production
 * Site: USA, France, China 
-* Tier= web, app, db, AdminAccess
+* Tier= web, app, db, db-bms
 
-![](https://github.com/fashaikh7/Images/blob/master/Topology-all-2.png)
+![]()
+
+
+
+
+
+
+
 
 ## Step 2) Create your tags
 Once we have defined our tags based on our application environment, next steps is to create global tags from the web-ui. 
