@@ -27,7 +27,7 @@ Note: In this use case, user will create tags and policies via kubernetes yaml f
 
    ![](https://github.com/fashaikh7/Images/blob/master/EnableSNAT.png)
 
-Note: In order for overlay to communicate with fabric, assign same RT (example 65000:100) to both virtual networks. 
+Note: In order for overlay to communicate with fabric, assign same RT (example 65000:100) to both virtual networks. Please note this should not be standard practice and should only be used for POC's. 
 
 ## Step 2) Create Link Local Service for vRouter Agent
 
