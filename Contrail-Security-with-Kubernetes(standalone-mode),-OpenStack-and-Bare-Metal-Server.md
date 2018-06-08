@@ -161,6 +161,11 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 
 ![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-bms-ip.png)
 
+6. Traffic from Kubernetes web pod to app pod on OpenStack
+![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-openstack-1.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-openstack-2.png)
+
 
 ## Step 9) Filtering and capturing relevant data
 There is lots of good information that can be gathered by applying filters and knowing where to get application data when you need it. Everything is very intuitive but in this section we'll show some snapshots.
