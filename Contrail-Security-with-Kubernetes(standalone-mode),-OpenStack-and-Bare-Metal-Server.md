@@ -156,6 +156,11 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 4. One can further drill down to find remote IP
 ![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-4.png)
 
+5. Traffic from Kubernetes web pod to DB on BMS
+![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-bms.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-bms-ip.png)
+
 
 ## Step 9) Filtering and capturing relevant data
 There is lots of good information that can be gathered by applying filters and knowing where to get application data when you need it. Everything is very intuitive but in this section we'll show some snapshots.
