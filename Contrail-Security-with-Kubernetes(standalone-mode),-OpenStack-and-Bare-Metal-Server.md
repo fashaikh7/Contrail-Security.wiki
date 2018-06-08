@@ -15,7 +15,7 @@ This tutorial walks you through setting up Contrail Security with Kubernetes (st
 ![](https://github.com/fashaikh7/Images/blob/master/K8-Topology-1.png)
 
 # Intent
-Our intention in this use case is to ensure that web>app>db across different environments namely OpenStack and Kubernetes. 
+Our intention in this use case is to ensure that web>app>db across different environments namely OpenStack and Kubernetes. We'll bring up a 3 tier applications (web>app>db) in Kubernetes and OpenStack environments. By using K8s network policies we'll demonstrate access can be granted or denied based on user intent. 
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8-Intent-1.png)
 
@@ -30,14 +30,39 @@ Our intention in this use case is to ensure that web>app>db across different env
  
 
 ## Step 1) Modeling your application
-Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA and France. This application (web & app) would like access to LDAP DB service which normally runs on a bare metal server. For this we'll create another tier tag called db-bms. To summarize:
+Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA, China and France. This application (web & app) would like access to LDAP DB service which normally runs on a bare metal server. For this we'll create another tier tag called db-bms. To summarize:
 
-* Application: HR-HCM
+* Application: HR-App-1
 * Deployment: development, production
 * Site: USA, France, China 
 * Tier= web, app, db, db-bms
 
-![]()
+
+## Step 2) Create your tags and policies from Kubernetes yaml file
+Once we have identified our tags based on our application environment, next steps is to create global tags. For Kubernetes, we can create application, deployment, site and tier tags from the yaml file. 
+
+1. From the Kubernetes master execute the following commands to bring up web, app and db
+
+   kubectl create -f [web-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/web-tier/web-tier-1.yaml)
+
+   kubectl create -f [app-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/app-tier/app-tier-1.yaml)
+
+   kubectl create -f [database-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/database-tier/database-tier-1.yaml)
+
+![](https://github.com/fashaikh7/Images/blob/master/K8PodRunning.png)
+
+2. Apply policies such that web>app, app>db, app>db-bms & web>db-bms
+
+   kubectl create -f [webtoapp.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
+
+   kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
+
+   kubectl create -f [policy-web-to-db-bms.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-db-bms.yml)
+
+   kubectl create -f [policy-app-to-db-bms.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db-bms.yml)
+
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-policiesall-1.png)
 
 
 
@@ -46,8 +71,7 @@ Understanding and defining your environment is perhaps the most important task. 
 
 
 
-## Step 2) Create your tags
-Once we have defined our tags based on our application environment, next steps is to create global tags from the web-ui. 
+
 1. Go to Configure> Tags> Global tags> +
 2. Create the following tags
 * Application: HR-HCM
