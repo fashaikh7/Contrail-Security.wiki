@@ -8,11 +8,13 @@ These POC guides are meant to help show case contrail security use cases and it'
 Note: We'll be using a 3 tier app namely web, app & db as an example to show case how intent based Contrail firewall policies can be applied in different uses cases.
 
 ## Contrail release 4.1
+Contrail Security was GA'ed in release 4.1. It is recommended to use latest Contrail release (5.0) for all future demos, POCs and deployments.
+
+## Contrail release 5.0
 1) [Contrail Security with OpenStack and Bare Metal Server (BMS)](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server)*
 
     Use Case: Visualization, OpenStack, BMS
 
-## Contrail release 5.0
 2) [Contrail Security with Kubernetes (nested mode) on OpenStack](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack)
 
     Use Case: Visualization, K8’s nested mode, K8’s network policy integration
