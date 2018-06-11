@@ -15,7 +15,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
     Use Case: Visualization, OpenStack, BMS
     
-    [Quick Demo:](https://youtu.be/33kCO4lV6QQ)
+    [Demo Link:](https://youtu.be/33kCO4lV6QQ)
 
 2) [Contrail Security with Kubernetes (nested mode) on OpenStack](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack)
 
