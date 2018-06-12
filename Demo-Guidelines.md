@@ -35,7 +35,27 @@ For setups already in bad state and require you to cleanup /var, the following s
     - df -h | grep /dev/mapper/
 
 ## Setting up K8s dashboard.
-1. 
+1. kubectl create -f [kubernetes-dashboard.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/kubernetes-dashboard.yaml)
+2. Validate dashboard is "UP"
+    kubectl get service -n kube-system
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-get-K8dashboard.png)
+
+3. To access the dashboard, you can assign a FIP to the service IP or enable SNAT feature.
+4. Copy the token
+   kubectl describe secret contrail-kube-manager -n kube-system
+
+![](https://github.com/fashaikh7/Images/blob/master/Copy-token.png)
+
+5. Access the dashboard via "Token"
+
+![](https://github.com/fashaikh7/Images/blob/master/dasboard-signin.png)
+
+6. K8 dashboard
+
+![](https://github.com/fashaikh7/Images/blob/master/K8-dasboard.png)
+
+
    
 
 
