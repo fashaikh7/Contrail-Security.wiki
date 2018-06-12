@@ -42,12 +42,15 @@ kubectl get service -n kube-system
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8-get-K8dashboard.png)
 
-3. To access the dashboard, you can assign a FIP to the service IP or enable SNAT feature.
-4. Copy the token
+3. Copy the token
    
 kubectl describe secret contrail-kube-manager -n kube-system
 
 ![](https://github.com/fashaikh7/Images/blob/master/Copy-token.png)
+
+4. To access the dashboard, you can assign a FIP to the service IP or enable SNAT feature.
+
+https://<service_ip>:443
 
 5. Access the dashboard via "Token"
 
