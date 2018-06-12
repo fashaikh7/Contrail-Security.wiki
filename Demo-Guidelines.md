@@ -48,7 +48,7 @@ kubectl describe secret contrail-kube-manager -n kube-system
 
 ![](https://github.com/fashaikh7/Images/blob/master/Copy-token.png)
 
-4. To access the dashboard, you can assign a FIP to the service IP or enable SNAT feature.
+4. To access the dashboard, you can assign a FIP to the service IP or enable SNAT/IP-Fabric feature.
 
 https://<service_ip>:443
 
