@@ -1,7 +1,7 @@
 #
 This page covers some demo tricks that you could follow.
 
-# Setting analytic data and statistics to 2 hours instead of default 48 hours
+## Setting analytic data and statistics to 2 hours instead of default 48 hours
 Some demo or POC setups do not have enough host memory and hence at times collector would stop writing to Cassandra if a certain threshold is hit. In order to avoid such a scenario, you could follow the below steps:
 
 1. Log on to your analytic container
@@ -17,7 +17,7 @@ Some demo or POC setups do not have enough host memory and hence at times collec
     - docker exec -it analytics_collector_1 bash
     - vi /etc/contrail/contrail-analytic-api.conf
 
-## Cleanup /var
+### Cleanup /var
 For setups already in bad state and require you to cleanup /var, the following steps could be followed to recover
 1. Follow steps #1 above
 2. Stop collector container
@@ -34,7 +34,8 @@ For setups already in bad state and require you to cleanup /var, the following s
 7. Check disk space
     - df -h | grep /dev/mapper/
 
-
+## Setting up K8s dashboard.
+1. 
    
 
 
