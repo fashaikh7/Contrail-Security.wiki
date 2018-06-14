@@ -36,15 +36,15 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
    Use Case: Multi–Cloud, Visualization, OpenStack, BMS, K8’s standalone mode, K8’s network policy integration
 
 
-5) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 6/28/2017**]()
+6) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 6/28/2017**]()
 
     Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
 ## Contrail release 5.0.1
-6) [vSRX/cSRX, SDSN Integration]()
-7) [Policy Generation]()
-8) [vRouter to vRouter Encryption]()
-9) [Policy Based Encryption]()
-10) [Policy Learn Mode]()
+7) [vSRX/cSRX, SDSN Integration]()
+8) [Policy Generation]()
+9) [vRouter to vRouter Encryption]()
+10) [Policy Based Encryption]()
+11) [Policy Learn Mode]()
 
 
