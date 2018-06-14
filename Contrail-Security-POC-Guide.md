@@ -41,7 +41,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
     Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
 ## Contrail release 5.0.1
-7) [vSRX/cSRX, SDSN Integration]()
+7) [Contrail Security Integration with SDSN - Junipers Cyber Security Platform]()
     
     Demo:[Link]()
 
