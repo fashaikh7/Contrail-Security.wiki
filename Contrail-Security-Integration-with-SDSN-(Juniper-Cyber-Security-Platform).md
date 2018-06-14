@@ -1,5 +1,25 @@
-### Below slides shows how the integration with works
+### Integration workflow
 
 ![](https://github.com/fashaikh7/Images/blob/master/sdsn-banner.png)
 
 ![](https://github.com/fashaikh7/Images/blob/master/sdsn-ngfw.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn1.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn2.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn3.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn4.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn5.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn-tpp.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn6.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn7.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn8.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/sdsn9.png)
