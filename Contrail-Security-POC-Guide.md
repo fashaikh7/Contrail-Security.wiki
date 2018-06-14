@@ -33,7 +33,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
 5) [Contrail Security in Multi-Cloud Environment - **ETA TBD**]()
    
-   Use Case: Multi–Cloud, Visualization, OpenStack, BMS, K8’s standalone mode, K8’s network policy integration
+    Use Case: Multi–Cloud, Visualization, OpenStack, BMS, K8’s standalone mode, K8’s network policy integration
 
 
 6) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 6/28/2017**]()
@@ -42,6 +42,11 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
 ## Contrail release 5.0.1
 7) [vSRX/cSRX, SDSN Integration]()
+    
+    Demo:[Link]()
+
+    Integration:[Workflow](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform))
+
 8) [Policy Generation]()
 9) [vRouter to vRouter Encryption]()
 10) [Policy Based Encryption]()
