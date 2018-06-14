@@ -41,8 +41,10 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
     Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
 ## Contrail release 5.0.1
-5) [Policy Based Encryption]()
-6) [Policy Learn Mode]()
-7) [vSRX/cSRX, SDSN Integration]()
-8) [Policy Generation]()
+6) [vSRX/cSRX, SDSN Integration]()
+7) [Policy Generation]()
+8) [vRouter to vRouter Encryption]()
+9) [Policy Based Encryption]()
+10) [Policy Learn Mode]()
+
 
