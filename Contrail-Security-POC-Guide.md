@@ -36,7 +36,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
    Use Case: Multi–Cloud, Visualization, OpenStack, BMS, K8’s standalone mode, K8’s network policy integration
 
 
-5) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 6/21/2017**]()
+5) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 6/28/2017**]()
 
     Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
