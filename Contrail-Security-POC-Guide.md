@@ -48,11 +48,11 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
     Integration:[Workflow](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform))
 
-8) [Policy Generation]()
+8) [Contrail Security - Policy Generation]()
 
     Demo:[Link]()
 
-9) [vRouter to vRouter Encryption]()
+9) [Contrail Security - vRouter to vRouter Encryption]()
 
     Demo:[Link](https://youtu.be/CqbMGX0moNU)
 
