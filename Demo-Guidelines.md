@@ -15,7 +15,7 @@ Some demo or POC setups do not have enough host memory and hence at times collec
     - docker start analytics_collector_1
 4. Validate that correct parameter is set in contrail-analytic-api.conf
     - docker exec -it analytics_collector_1 bash
-    - vi /etc/contrail/contrail-analytic-api.conf
+    - vi /etc/contrail/contrail-collector.conf
 
 ### Cleanup /var
 For setups already in bad state and require you to cleanup /var, the following steps could be followed to recover
