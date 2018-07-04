@@ -47,6 +47,11 @@ Use the following steps to install K8 on the master node:
 5. sudo apt-get install -y kubectl kubelet kubeadm docker-engine
 6. sudo vi /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
     - Comment out "#Environment="KUBELET_NETWORK_ARGS=--network-plugin=cni --cni-conf-dir=/etc/cni/net.d --cni-bin-dir=/opt/cni/bin"
+
+   Note: In latest kubernetes, edit "lib/kubelet/kubeadm-flags.env". Should look like betlow
+ 
+   KUBELET_KUBEADM_ARGS=--cgroup-driver=cgroupfs
+
 7. sudo systemctl daemon-reload;sudo service kubelet restart
 8. kubectl label node <master-node-name> node-role.opencontrail.org/controller=true
 9. sudo sysctl -w net.bridge.bridge-nf-call-iptables=1
