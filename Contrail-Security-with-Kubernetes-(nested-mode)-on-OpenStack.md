@@ -48,7 +48,7 @@ Use the following steps to install K8 on the master node:
 6. sudo vi /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
     - Comment out "#Environment="KUBELET_NETWORK_ARGS=--network-plugin=cni --cni-conf-dir=/etc/cni/net.d --cni-bin-dir=/opt/cni/bin"
 
-   Note: In latest kubernetes, edit "lib/kubelet/kubeadm-flags.env". Should look like betlow
+   Note: In Kubernetes v1.11.0, edit "lib/kubelet/kubeadm-flags.env". Should look like below
  
    KUBELET_KUBEADM_ARGS=--cgroup-driver=cgroupfs
 
