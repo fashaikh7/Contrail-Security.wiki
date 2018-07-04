@@ -114,6 +114,7 @@ Use the following steps to install K8 on the master node:
 
    Note: Core dns will get ip from docker bridge network. To get IP from CNI, simply delete the pod and it'll then 
          get IP from CNI
+         
          #kubectl delete pods -n kube-system coredns-78fcdf6894-kf2dv 
 
 ## Step 7) Launching a 3 tier App and apply policies
