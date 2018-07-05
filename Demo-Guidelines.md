@@ -1,15 +1,15 @@
 #
 This page covers some demo tricks that you could follow.
 
-## Setting analytic data and statistics to 2 hours instead of default 48 hours
+## Setting analytic data and statistics to 2 hours instead of defaults
 Some demo or POC setups do not have enough host memory and hence at times collector would stop writing to Cassandra if a certain threshold is hit. In order to avoid such a scenario, you could follow the below steps:
 
 1. Log on to your analytic container
     - docker exec -it analytics_collector_1 bash
 2. Edit the following parameters in your entrypoint.sh to either 2 or 10 hours. Save and exit from the container
     - [DEFAULT]
-    - analytics_data_ttl=${ANALYTICS_DATA_TTL:-10}
-    - analytics_statistics_ttl=${ANALYTICS_STATISTICS_TTL:-10}
+    - analytics_data_ttl=${ANALYTICS_DATA_TTL:-2}
+    - analytics_statistics_ttl=${ANALYTICS_STATISTICS_TTL:-2}
 3. Restart analytics_collector_1 container
     - docker stop analytics_collector_1
     - docker start analytics_collector_1
