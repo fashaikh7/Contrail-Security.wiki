@@ -34,6 +34,10 @@ For setups already in bad state and require you to cleanup /var, the following s
 7. Check disk space
     - df -h | grep /dev/mapper/
 
+Note: To disable collector messages:
+![](https://github.com/fashaikh7/Images/blob/master/Disable-commits-to-cassandra.png)
+
+
 ## Setting up K8s dashboard.
 1. kubectl create -f [kubernetes-dashboard.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/kubernetes-dashboard.yaml)
 2. Validate dashboard is "UP"
