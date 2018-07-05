@@ -39,7 +39,7 @@ Note: To disable collector messages:
 
 
 ## Setting up K8s dashboard.
-1. kubectl create -f [kubernetes-dashboard.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/kubernetes-dashboard.yaml)
+1. kubectl create -f [kubernetes-dashboard.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/kubernetes-dashboard.yaml)
 2. Validate dashboard is "UP"
     
 kubectl get service -n kube-system
