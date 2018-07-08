@@ -89,6 +89,7 @@ Use the following steps to install K8 on the master node:
 ## Step 6) Installing Contrail CNI
 
 1. Clone contrail-container-build repo in any server of your choice.
+   
    git clone https://github.com/Juniper/contrail-container-builder.git
 2. Populate common.env file (located in the top directory of the cloned contrail-container-builder repo) with info corresponding to your cluster and environment.
    
