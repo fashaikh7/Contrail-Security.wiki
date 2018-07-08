@@ -34,7 +34,7 @@ For setups already in bad state and require you to cleanup /var, the following s
 7. Check disk space
     - df -h | grep /dev/mapper/
 
-Note: To disable collector messages:
+Note: To disable writes to DB:
 ![](https://github.com/fashaikh7/Images/blob/master/Disable-commits-to-cassandra.png)
 
 
