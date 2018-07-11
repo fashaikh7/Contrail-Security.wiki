@@ -27,36 +27,32 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
     Demo:[Link](https://youtu.be/5ZEYZkIWd68)
 
-4) [Contrail Security with vCenter Only - **ETA 7/29/2017**](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-vCenter)
-
-    Use Case: Visualization, vCenter
-
-5) [Contrail Security in Multi-Cloud Environment - **ETA TBD**]()
+4) [Contrail Security in Multi-Cloud Environment - **ETA TBD**]()
    
     Use Case: Multi–Cloud, Visualization, OpenStack, BMS, K8’s standalone mode, K8’s network policy integration
 
     Demo:[Link](https://youtu.be/io3T4-NlPmg)
 
-6) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 7/29/2017**]()
+5) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 7/29/2017**]()
 
     Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
 ## Contrail release 5.0.1**
-7) [Contrail Security Integration with SDSN - Junipers Cyber Security Platform]()
+6) [Contrail Security Integration with SDSN - Junipers Cyber Security Platform]()
     
     Demo:[Link](https://youtu.be/8lFZVx5p2ZY)
 
     Integration:[Workflow](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform))
 
-8) [Contrail Security - Policy Generation]()
+7) [Contrail Security - Policy Generation]()
 
     Demo:[Link](https://youtu.be/Kai0vYvPPIg)
 
-9) [Contrail Security - vRouter to vRouter Encryption]()
+8) [Contrail Security - vRouter to vRouter Encryption]()
 
     Demo:[Link](https://youtu.be/CqbMGX0moNU)
 
-10) [Policy Based Encryption]()
-11) [Policy Learn Mode]()
+9) [Policy Based Encryption]()
+10) [Policy Learn Mode]()
 
 **POC guides will be available once 5.0.1 is officially released (Use Demo links to see capability)
