@@ -54,5 +54,6 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
 9) [Policy Based Encryption]()
 10) [Policy Learn Mode]()
+11) [Contrail Security with vCenter]()
 
 **POC guides will be available once 5.0.1 is officially released (Use Demo links to see capability)
