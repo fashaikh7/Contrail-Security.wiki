@@ -37,7 +37,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
     Demo:[Link](https://youtu.be/io3T4-NlPmg)
 
-6) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 7/8/2017**]()
+6) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 7/29/2017**]()
 
     Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
