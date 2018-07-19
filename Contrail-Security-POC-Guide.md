@@ -54,6 +54,5 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 10) [Contrail Security with vCenter]()
 11) [Policy Draft Mode(BETA) & Security Dashboard - **ETA 7/29/2017**]()
 
-    Use Case: Visualization, Security Dasboard, Policy Draft Mode
 
 **POC guides will be available once 5.0.1 is officially released (Use Demo links to see capability)
