@@ -34,7 +34,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
     Demo:[Link](https://youtu.be/io3T4-NlPmg)
 
 
-## Contrail release 5.0.1**
+## Contrail release 5.1**
 5) [Contrail Security Integration with SDSN - Junipers Cyber Security Platform]()
     
     Demo:[Link](https://youtu.be/8lFZVx5p2ZY)
@@ -55,4 +55,4 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 11) [Policy Draft Mode(BETA) & Security Dashboard]()
 
 
-**POC guides will be available once 5.0.1 is officially released (Use Demo links to see capability)
+**POC guides will be available once 5.1 is officially released (Use Demo links to see capability)
