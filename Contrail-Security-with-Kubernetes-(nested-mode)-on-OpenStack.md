@@ -6,7 +6,7 @@ Note: In this use case, user will create tags and policies via kubernetes yaml f
 # Prerequisite
  - Ensure Contrail is "UP" and running with at least 2 computes and 1 control node.
  - If not already done, please use the following procedure to bring up Contrail in release 5.0 with OpenStack Ocata.[Bringing up Contrail with release 5.0 Kolla Ocata
-](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Kolla-Ocata)
+](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Openstack-Kolla)
  - Following is the instance yaml files used in this demo topology [instance.yaml](https://github.com/fashaikh7/Contrail-Security/blob/master/instances.yaml)
  - Create an OpenStack project by the name of "Kube". This is where we'll bring up K8 master and minion on OpenStack
 
