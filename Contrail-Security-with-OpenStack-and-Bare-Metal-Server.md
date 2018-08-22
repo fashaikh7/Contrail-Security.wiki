@@ -89,6 +89,11 @@ Proxy (NGINX)
 
     docker run -itd --name web --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
 
+
+3. Access the web page with the front-end IP
+
+![](https://github.com/fashaikh7/Images/blob/master/redmine-front-end.png)
+
 Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
 
 ## Step 6) Enabling Security Policy Draft mode 
