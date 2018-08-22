@@ -4,7 +4,7 @@ This tutorial walks you through setting up Contrail Security with Kubernetes (st
 # Prerequisite
 1. Ensure Contrail is "UP" and running with at least 2 nova computes, 1 BMS, 1 master, 1 minion and 1 control node.
 2. If not already done, please use the following procedure to bring up Contrail in release 5.0 with OpenStack Ocata.[Bringing up Contrail with release 5.0 Kolla Ocata
-](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Kolla-Ocata)
+](https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Openstack-Kolla)
 3. [To install Contrail CNI on K8](https://github.com/Juniper/contrail-controller/wiki/Installing-Contrail-CNI-on-Kubernetes)
 4. Example [K8 instance.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/K8-instance.yaml)
 5. Create two OpenStack projects HR-DEV, HR-Prod & Kube. Set security group such that workloads are able to talk across projects.
