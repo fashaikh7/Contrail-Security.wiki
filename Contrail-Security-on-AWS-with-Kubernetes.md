@@ -44,7 +44,7 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 1. Find your EC2 instances by clicking on AWS (top left) > EC2 > Running Instances 
 
-2. Find Public IP address for your instances by clicking on the instance
+2. Find Public IP address for your instances by clicking on the instance.
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Public-IP.png)
 
@@ -55,6 +55,19 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Security-2.png)
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Security-3.png)
+
+4. Repeat step 3 for other 2 instances
+
+
+## Step 3) Accessing your EC2 instance from laptop
+
+1. Use the following command to access your EC2 instance from laptop
+
+### Access the instance
+
+   ssh -i <your-download-key>.pem centos@<public-ip>
+
+
 
 
 
