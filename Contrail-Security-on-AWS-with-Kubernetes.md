@@ -65,7 +65,7 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 ###Access the instance
 
-   'ssh -i <your-download-key>.pem centos@<public-ip>'
+   """ssh -i "<your-download-key>".pem centos@<public-ip>"""
 
 
 
