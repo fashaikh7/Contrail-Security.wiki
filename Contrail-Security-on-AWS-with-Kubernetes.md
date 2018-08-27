@@ -22,7 +22,15 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Choose-image.png)
 
-3. Edit number of instance to '3' and add "Network", "Subnet" and set "Auto-assign Public IP" to "Enable"
+3. Edit number of instance to '3' and add "Network", "Subnet" and set "Auto-assign Public IP" to "Enable". Hit "Add Storage" 
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-add-network.png)
+
+4. Edit "Size (GiB)" to "24" and hit "Add Tags"
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-add-Storage.png)
+
+5. 
 
 
 
