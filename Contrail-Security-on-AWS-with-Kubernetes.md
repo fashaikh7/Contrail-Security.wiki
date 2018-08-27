@@ -42,6 +42,20 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 ## Step 2) Setting up your EC2 instances 
 
+1. Find your EC2 instances by clicking on AWS (top left) > EC2 > Running Instances 
+
+2. Find Public IP address for your instances by clicking on the instance
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Public-IP.png)
+
+3. Set Inbound Security group to allow all traffic for subnet. Click on the instance and scroll to the left. Hit "CentOS 7 -x86...". Select "Action" and then "Edit inbound rules" from drop down. Based on your subnet, add inbound rules. 
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Security-1.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Security-2.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Security-3.png)
+
 
 
 
