@@ -6,7 +6,7 @@ This tutorial walks you through setting up Contrail Security with Kubernetes wit
 
 # Demo Topology
 
-![](https://github.com/fashaikh7/Images/blob/master/Screen%20Shot%202018-08-27%20at%201.57.03%20PM.png)
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Topology.png)
 
 # Intent
 Our intention in this use case is to ensure that web>app>db across different environments namely OpenStack and Kubernetes. We'll bring up a 3 tier applications (web>app>db) in Kubernetes and OpenStack environments. By using K8s network policies we'll demonstrate access can be granted or denied based on user intent. 
