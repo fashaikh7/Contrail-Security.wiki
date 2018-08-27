@@ -30,7 +30,20 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-add-Storage.png)
 
-5. 
+5. (OPTIONAL) Add tags if needed and hit "Configure Security Group"
+
+6. Take the default Security Group settings. We'll add inbound security groups once the instances are "UP"
+
+7. Review the configuration and hit "Launch"
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Launch-EC2.png)
+
+8. You'll be prompted to save your keys to access your instances. Please download the keys as they will be needed to access your instances from your laptop.
+
+## Step 2) Setting up your EC2 instances 
+
+
+
 
 
 
