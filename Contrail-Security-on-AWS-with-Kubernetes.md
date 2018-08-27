@@ -67,6 +67,14 @@ Access Instance
 
     ssh -i "<your-download-key>".pem centos@<public-ip>
 
+Enable root access to all nodes
+
+    sudo -i
+    sudo passwd (create your root password)
+    sudo sed -i 's/without-password/yes/g' /etc/ssh/sshd_config
+    sudo sed -i 's/PasswordAuthentication/yes/g' /etc/ssh/sshd_config
+    sudo sed -i 's/PermitRootLogin/yes/g' /etc/ssh/sshd_config
+    service ssh restart
 
 
 
