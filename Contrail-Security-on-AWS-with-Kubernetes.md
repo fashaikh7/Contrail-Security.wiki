@@ -76,8 +76,16 @@ Enable root access to all nodes
     sudo sed -i 's/PermitRootLogin/yes/g' /etc/ssh/sshd_config
     service ssh restart
 
+2. Repeat step#1 for all nodes
 
+3. Access your instances with root from your laptop
 
+Access your EC2 instance without key
+
+   ssh root@<public-ip>
+    
+
+## Step 4) Accessing your EC2 instance from laptop
 
 
 
