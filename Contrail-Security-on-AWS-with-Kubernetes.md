@@ -9,27 +9,18 @@ This tutorial walks you through setting up Contrail Security with Kubernetes wit
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Topology.png)
 
 # Intent
-Our intention in this use case is to ensure that web>app>db across different environments namely OpenStack and Kubernetes. We'll bring up a 3 tier applications (web>app>db) in Kubernetes and OpenStack environments. By using K8s network policies we'll demonstrate access can be granted or denied based on user intent. 
+We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. Our intention in this use case is to ensure Web > App > DB .By using K8s network policies we'll demonstrate access can be granted or denied based on user intent. 
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-Intent-1.png)
 
-## Match on site
+## Step 1) Bring up CentOS 7.5 EC2 instances on AWS
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-match-site-1.png)
+1. On AWS console select EC2 > Launch Instance > AWS Market Place > Search (centos) > Select CentOS 7 (x86_64)
 
-## Match on site and deployment
+![](https://github.com/fashaikh7/Images/blob/master/AWS-console-1.png)
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-match-site-deployment-1.png)
+2. 
 
- 
 
-## Step 1) Modeling your application
-Understanding and defining your environment is perhaps the most important task. This is where we decide what tags to create. In our example we'll have a 3 tier application comprising of web, app & db. This application will have 2 deployments being development and production. This application would be geographically distributed in USA, China and France. This application (web & app) would like access to LDAP DB service which normally runs on a bare metal server. For this we'll create another tier tag called db-bms. To summarize:
-
-* Application: HR-App-1
-* Deployment: development, production
-* Site: USA, France, China 
-* Tier= web, app, db, db-bms
 
 
 ## Step 2) Create your tags and policies from Kubernetes yaml file
