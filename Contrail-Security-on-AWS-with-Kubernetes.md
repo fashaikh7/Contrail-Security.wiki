@@ -63,9 +63,9 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 1. Use the following command to access your EC2 instance from laptop
 
-### Access the instance
+###Access the instance
 
-   ssh -i <your-download-key>.pem centos@<public-ip>
+   'ssh -i <your-download-key>.pem centos@<public-ip>'
 
 
 
