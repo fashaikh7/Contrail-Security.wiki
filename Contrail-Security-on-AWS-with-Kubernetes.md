@@ -164,81 +164,37 @@ ansible-playbook -e orchestrator=kubernetes -i inventory/ playbooks/install_cont
 ## Step 5) Create your tags and policies from Kubernetes yaml file
 
 1. From the Kubernetes master execute the following commands to bring up web, app and db
-```
-   kubectl create -f [web-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/web-tier/web-tier-1.yaml)
-```
-```
-   kubectl create -f [app-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/app-tier/app-tier-1.yaml)
-```
-```
-   kubectl create -f [database-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/database-tier/database-tier-1.yaml)
-```
 
-![](https://github.com/fashaikh7/Images/blob/master/K8PodRunning.png)
+   kubectl create -f [web-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/web-tier/web-tier-1.yaml)
+
+   kubectl create -f [app-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/app-tier/app-tier-1.yaml)
+
+   kubectl create -f [database-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/database-tier/database-tier-1.yaml)
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-pods.png)
 
 Tags created on Contrail:
-![web,app,db,db-bms](https://github.com/fashaikh7/Images/blob/master/tags-web-app-db.png)
-![site](https://github.com/fashaikh7/Images/blob/master/tags-site.png)
-![Application](https://github.com/fashaikh7/Images/blob/master/tag-appHR.png)
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Tags-on-contrail.png)
 
-2. Apply policies such that web>app, app>db, app>db-bms & web>db-bms
-```
+2. Apply policies such that web>app and app>db
+
    kubectl create -f [webtoapp.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
-```
-```
-   kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
-```
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-policiesall-1.png)
+   kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-netpol.png)
 
 Policies created on Contrail:
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-Policies-on-Contrail.png)
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Policies-on-contrail.png)
 
-## Step 3) Association of tags to OpenStack environment
-Since Kubernetes does not have visibility nor manages OpenStack environment, we will need to apply the tags created to OpenStack environment.
 
-1. Go to Infrastructure> Project settings> tags (*Select project HR-Dev)
-2. Assign Application, Site and Deployment tags as shown below
-![](https://github.com/fashaikh7/Images/blob/master/HR-DEV.png) 
-3. Repeat step #1-2 for project HR-Prod 
-![](https://github.com/fashaikh7/Images/blob/master/HR-Prod.png)
-4. Create IPAM for virtual network webvn, appvn and dbvn along with vDNS for each project
-5. Create virtual networks webvn, appvn and dbvn for each project (HR-Dev & HR-Prod) and assign appropiate tier tags. Assign same RT 63000:123 for all virtual networks to enable default allow all behavior.
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-networks-OpenStack.png)
 
-6. Attach db-bms tag to bare metal server: Configure> Networking> Default-Project> Ports> * select vHost0
 
-![](https://github.com/fashaikh7/Images/blob/master/K8-BMS-attachtags.png)
 
-## Step 4) Launching workloads and generating traffic
-Next we'll launch the 3 tier application to generate traffic. 
-1. Launch 3 VM's in each project 
+## Step 5) Create your tags and policies from Kubernetes yaml file
 
-![](https://github.com/fashaikh7/Images/blob/master/OpenStack-Projects-VMs.png)
-
-2. Install docker on each VM and launch the 3 tier application by following below steps:
-
-### TIER-1
-
-Database (MYSQL)
-
-    docker run -itd --name database --net=host -e MYSQL_ROOT_PASSWORD=secret -e MYSQL_DATABASE=redmine savvythru/three-tier-database
-
-### TIER-2
-
-Web (REDMINE)
-
-    docker run -itd --name app --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret savvythru/three-tier-frontend
-
-### TIER-3
-
-Proxy (NGINX)
-
-    docker run -itd --name web --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
-
-Note: If you'd not like to install 3 tier application on OpenStack VM's then you can run the following quick script to [Generate_traffic](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/Generate_traffic.sh)
 
 ## Step 5) Validate 3 tier-app by accessing web front-end
 1. Get the service IP of the web front-end
