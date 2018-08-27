@@ -63,11 +63,9 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 1. Use the following command to access your EC2 instance from laptop
 
-Access Instance (MYSQL)
+Access Instance
 
     ssh -i "<your-download-key>".pem centos@<public-ip>
-
-    docker run -itd --name database --net=host -e MYSQL_ROOT_PASSWORD=secret -e MYSQL_DATABASE=redmine savvythru/three-tier-database
 
 
 
