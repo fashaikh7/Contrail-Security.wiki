@@ -189,11 +189,27 @@ Policies created on Contrail:
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Policies-on-contrail.png)
 
 
+## Step 6) Accessing Contrail web-ui from Firefox (local browser)
+
+1. [Download FireFox on your local laptop](https://www.mozilla.org/en-US/firefox/new/)
+
+2. Setup SOCKS Proxy by going to "Preferences" > "Network Proxy" > "Settings"
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Proxy-1.png)
+
+3. Select "Manual proxy configuration" > "SOCKS HOST" value 127.0.0.1 > Port "1089" and hit "OK"
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Proxy-2.png)
+
+4. Open command line on your laptop and run the following command
+
+```
+ssh -D 1089 root@<public-ip-compute>
+```
 
 
 
 
-## Step 5) Create your tags and policies from Kubernetes yaml file
 
 
 ## Step 5) Validate 3 tier-app by accessing web front-end
