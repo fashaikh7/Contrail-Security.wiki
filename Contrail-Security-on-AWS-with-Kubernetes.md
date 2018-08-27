@@ -18,7 +18,11 @@ We'll bring up a 3 tier applications (web, app, db) in Kubernetes environments. 
 
 ![](https://github.com/fashaikh7/Images/blob/master/AWS-console-1.png)
 
-2. 
+2. Select Instance Type "t2.2xlarge" and hit "Configure Instance Details
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Choose-image.png)
+
+3. Edit number of instance to '3' and add "Network", "Subnet" and set "Auto-assign Public IP" to "Enable"
 
 
 
