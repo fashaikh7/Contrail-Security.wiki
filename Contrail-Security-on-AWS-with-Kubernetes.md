@@ -108,34 +108,46 @@ global_configuration:
   CONTAINER_REGISTRY: opencontrailnightly
 provider_config:
   bms:
-   ssh_pwd: <Password>
-   ssh_user: root
-   ssh_public_key: /root/.ssh/id_rsa.pub
-   ssh_private_key: /root/.ssh/id_rsa
-   domainsuffix: local
+    ssh_pwd: c0ntrail123
+    ssh_user: root
+    ssh_public_key: /root/.ssh/id_rsa.pub
+    ssh_private_key: /root/.ssh/id_rsa
+    ntpserver: 66.129.255.62
+    domainsuffix: local
 instances:
-  bms1:
-   provider: bms
-   roles:            # Optional.  If roles is not defined, all below roles will be created
-      config_database:         # Optional.
-      config:                  # Optional.
-      control:                 # Optional.
-      analytics_database:      # Optional.
-      analytics:               # Optional.
-      webui:                   # Optional.
-      k8s_master:              # Optional.
-      kubemanager:             # Optional.
-   ip: <BMS1 IP>
-  bms2:
-   provider: bms
-   roles:            # Optional.  If roles is not defined, all below roles will be created
-     vrouter:        # Optional.
-     k8s_node:       # Optional.
-   ip: <BMS2 IP>
+  ip-192-168-0-249:
+    provider: bms
+    ip: 192.168.0.249
+    roles:
+      config_database:
+      config:
+      control:
+      analytics_database:
+      analytics:
+      webui:
+      k8s_master:
+      kubemanager:
+  ip-192-168-0-245:
+    provider: bms
+    ip: 192.168.0.245
+    roles:
+      vrouter:
+        VROUTER_GATEWAY: 192.168.0.129
+      k8s_node:
+  ip-192-168-0-191:
+    provider: bms
+    ip: 192.168.0.191
+    roles:
+      vrouter:
+        VROUTER_GATEWAY: 192.168.0.129
+      k8s_node:
 contrail_configuration:
-  CONTAINER_REGISTRY: opencontrailnightly
-  CONTRAIL_VERSION: latest
-  KUBERNETES_CLUSTER_PROJECT: {}
+  CONTROLLER_NODES: 192.168.0.249
+  CONTRAIL_CONTAINER_TAG: 5.0.1-0.214-ocata
+  CLOUD_ORCHESTRATOR: kubernetes
+  CONFIG_NODEMGR__DEFAULTS__minimum_diskGB: 4
+  DATABASE_NODEMGR__DEFAULTS__minimum_diskGB: 4
+  #JVM_EXTRA_OPTS: "-Xms1g -Xmx2g"
 ```
 
 * Run Configure
@@ -149,18 +161,18 @@ ansible-playbook -e orchestrator=kubernetes -i inventory/ playbooks/install_k8s.
 ansible-playbook -e orchestrator=kubernetes -i inventory/ playbooks/install_contrail.yml
 ```
 
-
-
-## Step 2) Create your tags and policies from Kubernetes yaml file
-Once we have identified our tags based on our application environment, next steps is to create global tags. For Kubernetes, we can create application, deployment, site and tier tags from the yaml file. 
+## Step 5) Create your tags and policies from Kubernetes yaml file
 
 1. From the Kubernetes master execute the following commands to bring up web, app and db
-
+```
    kubectl create -f [web-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/web-tier/web-tier-1.yaml)
-
+```
+```
    kubectl create -f [app-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/app-tier/app-tier-1.yaml)
-
+```
+```
    kubectl create -f [database-tier-1.yaml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/3tierApp/database-tier/database-tier-1.yaml)
+```
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8PodRunning.png)
 
@@ -170,15 +182,12 @@ Tags created on Contrail:
 ![Application](https://github.com/fashaikh7/Images/blob/master/tag-appHR.png)
 
 2. Apply policies such that web>app, app>db, app>db-bms & web>db-bms
-
+```
    kubectl create -f [webtoapp.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
-
+```
+```
    kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
-
-   kubectl create -f [policy-web-to-db-bms.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-db-bms.yml)
-
-   kubectl create -f [policy-app-to-db-bms.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db-bms.yml)
-
+```
 
 ![](https://github.com/fashaikh7/Images/blob/master/K8-policiesall-1.png)
 
