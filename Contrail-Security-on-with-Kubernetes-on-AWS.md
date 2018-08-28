@@ -251,7 +251,7 @@ kubectl get pods --show-labels -o wide || true && kubectl get service --all-name
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Service-IP-Hit.png)
 
 
-## Step 9) Enabling Security Policy Draft mode 
+## Step 9) Enabling session export rate 
 Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
 
 1. Go to Configure> Forwarding Options> Edit
@@ -261,7 +261,7 @@ Contrail security visualization relies on session statistics which by default ar
 ## Step 8) Validation of Traffic via Visualization
 Visualization is perhaps the most important pillar of Contrail Security. This gives detailed view of all traffic (tagged or untagged) on the cluster and helps administrators identify compliant and non-compliant flows. 
 
-1. Got to Monitor> Security> Traffic Groups> * Select "Kube"
+1. Got to Monitor> Security> Traffic Groups> * Select "k8s-default"
 ![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-1.png)
 
 2. Single click on the traffic arc gives session type/port along with policy name
