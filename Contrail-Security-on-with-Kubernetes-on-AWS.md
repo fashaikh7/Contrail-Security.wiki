@@ -207,6 +207,25 @@ Policies created on Contrail:
 ssh -D 1089 root@<public-ip-compute>
 ```
 
+5. Open and new tab on Firefox Browser execute the following:
+
+```
+https://<internal-controll-ip>:8143
+```
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Contrail-login.png)
+
+
+## Step 7) Leaking routes between Kubernetes pod network and default IP-Fabric
+
+1. Set route target of ip-fabric network to 65000:123. On the web-ui select Configure > Networks > default-project. Edit the ip-fabric network by adding route target 65000:123. Below are example snapshots
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-RT-Default-1.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-RT-Default-2.png)
+
+
+2. Set route target of Kubernetes pod network to 65000:123. On the web-ui select Configure > Networks > k8s-default. Edit the "k8s-default-pod-network" network by adding route target 65000:123. Below are example snapshots
 
 
 
