@@ -34,7 +34,7 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
     Demo:[Link](https://youtu.be/io3T4-NlPmg)
 
 
-5) [Contrail Security on AWS - **ETA TBD**]()
+5) [Contrail Security with Kubernetes on AWS](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-on-with-Kubernetes-on-AWS)
 
     Use Case: Visualization, K8’s standalone mode, K8’s network policy integration
 
