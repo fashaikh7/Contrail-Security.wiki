@@ -227,27 +227,31 @@ https://<internal-controll-ip>:8143
 
 2. Set route target of Kubernetes pod network to 65000:123. On the web-ui select Configure > Networks > k8s-default. Edit the "k8s-default-pod-network" network by adding route target 65000:123. Below are example snapshots
 
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-RT-K8s-1.png)
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-RT-K8s-2.png)
 
 
 
+## Step 8) Validate 3 tier-app by accessing web front-end
 
-## Step 5) Validate 3 tier-app by accessing web front-end
 1. Get the service IP of the web front-end
 
-![](https://github.com/fashaikh7/Images/blob/master/ServiceIP.png)
+Run the following command 
+
+```
+kubectl get pods --show-labels -o wide || true && kubectl get service --all-namespaces || true && kubectl get netpol --all-namespaces
+```
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Service-IP.png)
+
 
 2. Access the web page with the service IP
 
-![](https://github.com/fashaikh7/Images/blob/master/redmine-front-end.png)
+![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-Service-IP-Hit.png)
 
 
-## Step 6) Enabling Security Policy Draft mode 
-In Contrail release 5.0, draft mode feature has been introduced which allows administrator to review a policy before if can be committed. By default this feature is disabled and can be enabled via the following:
-
-1. Go to Configure> Security> Security policy> Security Policy Draft (* check)
-![](https://github.com/fashaikh7/Images/blob/master/Enable-Draft-Mode.png)
-
-## Step 7) Enable Session Export Rate
+## Step 9) Enabling Security Policy Draft mode 
 Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
 
 1. Go to Configure> Forwarding Options> Edit
@@ -268,17 +272,6 @@ Visualization is perhaps the most important pillar of Contrail Security. This gi
 
 4. One can further drill down to find remote IP
 ![](https://github.com/fashaikh7/Images/blob/master/Visualization-K8-4.png)
-
-5. Traffic from Kubernetes web pod to DB on BMS
-![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-bms.png)
-
-![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-bms-ip.png)
-
-6. Traffic from Kubernetes web pod to app pod on OpenStack
-![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-openstack-1.png)
-
-![](https://github.com/fashaikh7/Images/blob/master/k8-web-to-openstack-2.png)
-
 
 ## Step 9) Filtering and capturing relevant data
 There is lots of good information that can be gathered by applying filters and knowing where to get application data when you need it. Everything is very intuitive but in this section we'll show some snapshots.
