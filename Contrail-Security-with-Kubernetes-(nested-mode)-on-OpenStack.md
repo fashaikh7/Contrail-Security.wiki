@@ -40,34 +40,62 @@ Note: In order for overlay to communicate with fabric, assign same RT (example 6
 ## Step 4) Installing Kubernetes on Master VM
 
 Use the following steps to install K8 on the master node:
+```
 1. apt-get install -y curl;apt-get install -y apt-transport-https
+```
+```
 2. sudo curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+```
+```
 3. sudo echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" > /etc/apt/sources.list.d/kubernetes.list
+```
+```
 4. sudo apt-get update;sudo swapoff -a
+```
+```
 5. sudo apt-get install -y kubectl kubelet kubeadm docker-engine
+```
+```
 6. sudo vi /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
+```
+
     - Comment out "#Environment="KUBELET_NETWORK_ARGS=--network-plugin=cni --cni-conf-dir=/etc/cni/net.d --cni-bin-dir=/opt/cni/bin"
 
    Note: In Kubernetes v1.11.0, edit "lib/kubelet/kubeadm-flags.env". Should look like below
  
    KUBELET_KUBEADM_ARGS=--cgroup-driver=cgroupfs
-
+```
 7. sudo systemctl daemon-reload;sudo service kubelet restart
+```
+```
 8. kubectl label node <master-node-name> node-role.opencontrail.org/controller=true
+```
+```
 9. sudo sysctl -w net.bridge.bridge-nf-call-iptables=1
+```
+```
 10. sudo systemctl stop firewalld; sudo systemctl disable firewalld
+```
+```
 11. kubeadm init
+```
 12. Once "kubeadm init" completes, copy the output which would be like below:
 
     "kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650"
-
+```
 13. mkdir -p $HOME/.kube
+```
+```
 14. sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+```
+```
 15. sudo chown $(id -u):$(id -g) $HOME/.kube/config
+```
+```
 16. Put "sudo chown $(id -u):$(id -g) $HOME/.kube/config” in to bash (vi ~/.bashrc)
 
     add "sudo chown $(id -u):$(id -g) $HOME/.kube/config”
-
+```
 ## Step 5) Installing Kubernetes on Minion VM
 
 1. apt-get install -y curl;apt-get install -y apt-transport-https
