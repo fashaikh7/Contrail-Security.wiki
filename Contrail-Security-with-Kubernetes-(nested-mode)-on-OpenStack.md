@@ -126,8 +126,10 @@ Use the following steps to install K8 on the master node:
 ```
 ```
 8. Execute the output from Step5).12
+```
 ```   
    "kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650"
+```
 ```
 ## Validate Kubernetes Cluster is "UP"
 
