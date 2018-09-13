@@ -53,8 +53,9 @@ kubectl describe secret contrail-kube-manager -n kube-system
 ![](https://github.com/fashaikh7/Images/blob/master/Copy-token.png)
 
 Note: If you brought up K8s via ansible-deployer then you'll find the token by the following steps below:
+
 '''   
- a. kubectl describe secret contrail-kubemanager -n contrail
+a. kubectl describe secret contrail-kubemanager -n contrail
 '''
 
 4. To access the dashboard, you can assign a FIP to the service IP or enable SNAT/IP-Fabric feature.
