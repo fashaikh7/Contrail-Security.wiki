@@ -1,9 +1,9 @@
 #
 This page cover demo videos for Contrail Security
 
-**1) Securing Applications in MultiCloud(Azure) Environments  -**
+**1) Securing Applications in Contrail Enterprise Multi-Cloud (CEM)  -**
   
-   [Use Case: Contrail Security, Multi-cloud (Azure), K8s, On-Prem, vSRX, Visualization ](https://www.youtube.com/watch?v=3Tr6VDiu5_k)
+   [Use Case: Contrail Enterprise Multi-cloud, Multi-cloud (Azure), K8s, On-Prem, vSRX, Visualization ](https://www.youtube.com/watch?v=3Tr6VDiu5_k)
 
 **2) Contrail Security Uses Cases with K8s and OpenStack -**
   
