@@ -75,19 +75,19 @@ Next we'll launch the 3 tier application to generate traffic.
 
 Database (MYSQL)
 
-    docker run -itd --name database --net=host -e MYSQL_ROOT_PASSWORD=secret -e MYSQL_DATABASE=redmine savvythru/three-tier-database
+    docker run -itd --name database --net=host -e MYSQL_ROOT_PASSWORD=secret -e MYSQL_DATABASE=redmine fashaikh7/database
 
 ### TIER-2
 
 Web (REDMINE)
 
-    docker run -itd --name app --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret savvythru/three-tier-frontend
+    docker run -itd --name app --net=host -e REDMINE_DB_MYSQL=<database-tier-ip-address> -e REDMINE_DB_PASSWORD=secret fashaikh7/frontend
 
 ### TIER-3
 
 Proxy (NGINX)
 
-    docker run -itd --name web --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 savvythru/three-tier-proxy
+    docker run -itd --name web --net=host -e REDMINE_SVC=<web-tier-ip-address> -e REDMINE_SVC_PORT=3000 fashaikh7/proxy
 
 
 3. Access the web page with the front-end IP
