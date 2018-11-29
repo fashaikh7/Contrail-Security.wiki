@@ -5,8 +5,7 @@
 
 ### 2. If ACL is created in one direction, what is setup for the return connection?
 #### Answer: 
-    
-     Contrail security is session based, hence it creates reverse flow automatically, user doesn’t have to add explicit rule for reverse traffic. The return ACL is created per flow, dynamically at the vrouter.
+Contrail security is session based, hence it creates reverse flow automatically, user doesn’t have to add explicit rule for reverse traffic. The return ACL is created per flow, dynamically at the vrouter.
 
 
 
