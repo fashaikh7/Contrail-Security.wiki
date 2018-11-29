@@ -91,6 +91,7 @@ Yes, Configure> Networking> Default-Project> Ports> * select vHost0
 
 #### Answer:
 Draft mode gives Admins the ability to review a change prior to it being pushed to the system. Once enabled, all policy changes are kept as draft where admins can review and commit.
+
 [Enable Draft mode](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server#step-6-enabling-security-policy-draft-mode)
 
 
