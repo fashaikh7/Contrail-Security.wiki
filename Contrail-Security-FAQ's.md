@@ -19,7 +19,7 @@ We do have option to configuration SLO (secure logging objects) objects with an 
 #### Answer: 
 There is a configuration option available for ‘flow aging ‘ at Global Configuration/Flow Aging tab.
 
-### 5. Do we have any integration with SDSN (juniper cyber security framework) and vSRX?
+### 5. Do we have any integration with SDSN (Juniper Cyber Security Framework) and vSRX?
 
 #### Answer:
 [Integration](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform))
@@ -43,8 +43,7 @@ Absolutely! With a single Contrail controller, you can manage/secure multiple ap
 #### Answer:
 Yes, but keep in mind each orchestration system manages it's own workloads and don't have information about other environments. Only Contrail would know about all the environments so ensure that tags are defined and policy applied accordingly. Below is an example where 3 tier application is spread across 3 environment i.e web(Kubernetes), app (OpenStack VM) and DB(on BMS server).
 [Quick PoC](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
-
-[Demo](https://www.youtube.com/watch?v=5ZEYZkIWd68&feature=youtu.be)
+[& Demo](https://www.youtube.com/watch?v=5ZEYZkIWd68&feature=youtu.be)
 
 
 
