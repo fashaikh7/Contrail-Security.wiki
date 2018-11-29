@@ -94,4 +94,9 @@ Draft mode gives Admins the ability to review a change prior to it being pushed 
 
 [Enable Draft mode](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server#step-6-enabling-security-policy-draft-mode)
 
+### 5. What information can I capture from Contrail Security Visualization?
 
+#### Answer:
+There is a lot rich data that one can learn about an application via Contrail Security Visualization. Some important ones are flow direction, compliant vs non compliant flows, policy name, session information, local and remote IP's, traffic endpoints and much much more. Here is are some examples:
+[1. Capturing Relevant Data](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack#step-11-filtering-and-capturing-relevant-data)
+[2. Validation of Traffic Visualization](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack#step-10-validation-of-traffic-via-visualization)
