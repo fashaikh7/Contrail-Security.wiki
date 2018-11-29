@@ -22,9 +22,8 @@ There is a configuration option available for ‘flow aging ‘ at Global Config
 ### 5. Do we have any integration with SDSN (Juniper Cyber Security Framework) and vSRX?
 
 #### Answer:
-[Integration](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform)
-
-[Demo](https://www.youtube.com/watch?v=8lFZVx5p2ZY&feature=youtu.be)
+[Integration WorkFlow](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform))
+[Demo Link](https://www.youtube.com/watch?v=8lFZVx5p2ZY&feature=youtu.be)
 
 ### 6. Is Contrail Security really working as Stateful inspection firewall?
 
