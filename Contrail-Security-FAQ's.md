@@ -14,7 +14,12 @@ https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.m
 #### Answer: 
     We do have option to configuration SLO (secure logging objects) objects with an association to security policy /rules
 
-### 4. Can we configure or is there a default stateful flow timeout
+### 4. Can we configure or is there a default stateful flow timeout?
 
 #### Answer: 
     There is a configuration option available for ‘flow aging ‘ at Global Configuration/Flow Aging tab.
+
+### 5. I don't see session information in my visualization? How do to I enable it?
+
+#### Answer:
+https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server#step-7-enable-session-export-rate
