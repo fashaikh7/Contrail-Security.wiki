@@ -38,6 +38,16 @@ Contrail Security in 5.0.1 introduces other features, such as (but not only) tag
 Absolutely! With a single Contrail controller, you can manage/secure multiple applications spread across multiple clouds (Azure, AWS, GCP etc).
 [Quick Demo](https://www.youtube.com/watch?v=BJg2hZgKUEM&feature=youtu.be)
 
+### 8. Can we use single policy to manage applications spread across multiple orchestration system like Kubernetes, Mesos, OpenStack ?
+
+#### Answer:
+Yes, but keep in mind each orchestration system manages it's own workloads and don't have information about other environments. Only Contrail would know about all the environments so ensure that tags are defined and policy applied accordingly. Below is an example where 3 tier application is spread across 3 environment i.e web(Kubernetes), app (OpenStack VM) and DB(on BMS server).
+[Quick PoC](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server)
+[Demo](https://www.youtube.com/watch?v=5ZEYZkIWd68&feature=youtu.be)
+
+
+
+
 ## Configuration Questions
 
 ### 1. I don't see session information in my visualization? How do I enable it?
