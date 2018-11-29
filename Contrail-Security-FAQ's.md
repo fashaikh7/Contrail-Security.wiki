@@ -7,9 +7,6 @@
  ### Answer: 
     Contrail security is session based, hence it creates reverse flow automatically, user doesn’t have to add explicit rule for reverse traffic. The return ACL is created per flow, dynamically at the vrouter.
 
----> or src 2.2.2.2 port 80 dst 1.1.1.1 port 10000
-
-This one if the syn packet of the flow has src port 10000.
 
 
 ### 3. Do we support Logging of connections? 
