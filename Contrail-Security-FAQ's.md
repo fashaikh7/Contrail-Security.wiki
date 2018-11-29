@@ -18,3 +18,11 @@ or src 2.2.2.2 port 80 dst 1.1.1.1 port 10000
 
 This one if the syn packet of the flow has src port 10000.
 
+
+### 3. Do we support Logging of connections? 
+
+<Answer> We do have option to configuration SLO (secure logging objects) objects with an association to security policy /rules
+
+### 4. Can we configure or is there a default stateful flow timeout
+
+<Answer> There is a configuration option available for ‘flow aging ‘ at Global Configuration/Flow Aging tab.
