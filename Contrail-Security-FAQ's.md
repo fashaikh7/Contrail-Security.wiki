@@ -101,3 +101,23 @@ Draft mode gives Admins the ability to review a change prior to it being pushed 
 There is a lot rich data that one can learn about an application via Contrail Security Visualization. Some important ones are flow direction, compliant vs non compliant flows, policy name, session information, local and remote IP's, traffic endpoints and much much more. Here is are some examples:
 [1. Capturing Relevant Data](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack#step-11-filtering-and-capturing-relevant-data)
 [2. Validation of Traffic Visualization](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack#step-10-validation-of-traffic-via-visualization)
+
+
+### 6. Where can we find more elaborate list of Kubernetes commands?
+
+#### Answer:
+There are great documents online which are very helpful. Here is something I use daily
+https://kubernetes.io/docs/reference/kubectl/cheatsheet/
+
+### 7. How can we access overlay IP address, for example contrail-webui or Kubernetes dashboard?
+
+
+#### Answer:
+There are multiple ways but here is the way that I find easiest:
+[Access Overlay IP's](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-6-accessing-contrail-web-ui-from-firefox-local-browser)
+
+### 8. Where can one find the order in which Kubernetes policies are applied in default K8s APS?
+
+#### Answer:
+You find Configure>Global Policies >*Select APS(K8s) >Drop down. FW Policies shown here are ordered.
+[Snap shot](https://github.com/fashaikh7/Images/blob/master/K8s%20APS-Policy-Ordering.png)
