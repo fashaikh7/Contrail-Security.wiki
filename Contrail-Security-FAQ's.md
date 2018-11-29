@@ -27,4 +27,10 @@ There is a configuration option available for ‘flow aging ‘ at Global Config
 #### Answer:
 [Enable Session Export Rate](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server#step-7-enable-session-export-rate)
 
+### 2. Is there 3 tier application example that we can use both for Kubernetes and OpenStack environment?
+
+#### Answer:
+[Deploying a 3 tier App on OpenStack VM's](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server#step-5-launching-workloads-and-generating-traffic)
+[Deploying a 3 tier App with Kubernetes](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack#step-7-launching-a-3-tier-app-and-apply-policies)
+
 
