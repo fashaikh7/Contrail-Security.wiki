@@ -56,7 +56,7 @@ Global tags are those which can be used across all projects. For example a netwo
 #### Answer:
 Tags are created and managed by kube-manager software component, which uses a bunch of heuristics to determine if a Tag is still relevant in the system. If not, the Tag will be removed from the config. So user interaction is not required w.r.t  Contrail Tags that are created for K8s labels. So no configuration is required from Web UI or API. 
 
-### 11. Does Contrail Security provide sometime of encryption ?
+### 11. Does Contrail Security provide some type of encryption ?
 
 #### Answer:
 We do have host (compute) to host (compute) encryption to secure traffic.
