@@ -46,7 +46,15 @@ Yes, but keep in mind each orchestration system manages it's own workloads and d
 [& Demo](https://www.youtube.com/watch?v=5ZEYZkIWd68&feature=youtu.be)
 
 
+### 9. What's the difference between global and project tags?
 
+#### Answer:
+Global tags are those which can be used across all projects. For example a network admin may choose to create global tags and write policy for these tags for the entire cluster. Project scope tags are only visible to project owners to use in their environment.
+
+### 10. In Kubernetes environment, who manages tags and labels?
+
+#### Answer:
+Tags are created and managed by kube-manager software component, which uses a bunch of heuristics to determine if a Tag is still relevant in the system. If not, the Tag will be removed from the config. So user interaction is not required w.r.t  Contrail Tags that are created for K8s labels. So no configuration is required from Web UI or API. 
 
 ## Configuration Questions
 
