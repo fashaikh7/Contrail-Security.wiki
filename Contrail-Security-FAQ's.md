@@ -1,3 +1,5 @@
+##Feature/Capability Questions
+
 ### 1. Where can we find Contrail Security solution details?
 
 #### Answer:  
@@ -6,8 +8,6 @@
 ### 2. If ACL is created in one direction, what is setup for the return connection?
 #### Answer: 
 Contrail security is session based, hence it creates reverse flow automatically, user doesn’t have to add explicit rule for reverse traffic. The return ACL is created per flow, dynamically at the vrouter.
-
-
 
 ### 3. Do we support Logging of connections? 
 
@@ -19,7 +19,12 @@ We do have option to configuration SLO (secure logging objects) objects with an 
 #### Answer: 
 There is a configuration option available for ‘flow aging ‘ at Global Configuration/Flow Aging tab.
 
-### 5. I don't see session information in my visualization? How do I enable it?
+
+##Configuration Questions
+
+### 1. I don't see session information in my visualization? How do I enable it?
 
 #### Answer:
 [Enable Session Export Rate](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server#step-7-enable-session-export-rate)
+
+
