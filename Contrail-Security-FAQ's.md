@@ -62,7 +62,7 @@ Tags are created and managed by kube-manager software component, which uses a bu
 We do have host (compute) to host (compute) encryption to secure traffic.
 [Quick Demo](https://www.youtube.com/watch?v=CqbMGX0moNU&feature=youtu.be)
 
-### 12. Where can we find Contrail Security Demo video?
+### 12. Where can we find Contrail Security uses case demo videos?
 
 #### Answer:
 [All Demo Videos](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Demo-Videos)
