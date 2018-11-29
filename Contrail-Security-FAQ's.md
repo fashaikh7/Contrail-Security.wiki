@@ -1,7 +1,7 @@
 ### 1. Where can we find Contrail Security solution details?
 
 ### Answer:  
-    https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.md
+    <https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.md>
 
 ### 2. If ACL is created in one direction, what is setup for the return connection?
 Example:
