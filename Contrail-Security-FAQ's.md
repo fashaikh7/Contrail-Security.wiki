@@ -121,3 +121,8 @@ There are multiple ways but here is the way that I find easiest:
 #### Answer:
 You find Configure>Global Policies >*Select APS(K8s) >Drop down. FW Policies shown here are ordered.
 [Snap shot](https://github.com/fashaikh7/Images/blob/master/K8s%20APS-Policy-Ordering.png)
+
+### 9. How can we setup Kubernetes dashboard?
+
+#### Answer:
+[Setting Kubernetes Dashboard](https://github.com/fashaikh7/Contrail-Security/wiki/Demo-Guidelines#setting-up-k8s-dashboard)
