@@ -71,4 +71,15 @@ Tags are created and managed by kube-manager software component, which uses a bu
 
 [Deploying a 3 tier App with Kubernetes](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-(nested-mode)-on-OpenStack#step-7-launching-a-3-tier-app-and-apply-policies)
 
+### 3. Can we assign tags to vHost0 interface?
+
+#### Answer:
+Yes, Configure> Networking> Default-Project> Ports> * select vHost0
+
+### 4. What is draft mode and how can we enable it?
+
+#### Answer:
+Draft mode gives Admins the ability to review a change prior to it being pushed to the system. Once enanled, all policy changes made end up in draft mode where admins can review and commit.
+[Enable Draft mode](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes(standalone-mode),-OpenStack-and-Bare-Metal-Server#step-6-enabling-security-policy-draft-mode)
+
 
