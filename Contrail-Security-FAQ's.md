@@ -1,7 +1,7 @@
 ### 1. Where can we find Contrail Security solution details?
 
 #### Answer:  
-https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.md
+[Solution Details](https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.md)
 
 ### 2. If ACL is created in one direction, what is setup for the return connection?
 #### Answer: 
@@ -19,7 +19,7 @@ https://github.com/Juniper/contrail-specs/blob/master/fw_security_enhancements.m
 #### Answer: 
     There is a configuration option available for ‘flow aging ‘ at Global Configuration/Flow Aging tab.
 
-### 5. I don't see session information in my visualization? How do to I enable it?
+### 5. I don't see session information in my visualization? How do I enable it?
 
 #### Answer:
 [Enable Session Export Rate](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server#step-7-enable-session-export-rate)
