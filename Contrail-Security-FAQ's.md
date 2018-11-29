@@ -19,6 +19,24 @@ We do have option to configuration SLO (secure logging objects) objects with an 
 #### Answer: 
 There is a configuration option available for ‘flow aging ‘ at Global Configuration/Flow Aging tab.
 
+### 5. Do we have any integration with SDSN (juniper cyber security framework) and vSRX?
+
+#### Answer:
+[Integration](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-Integration-with-SDSN-(Juniper-Cyber-Security-Platform))
+[Demo](https://www.youtube.com/watch?v=8lFZVx5p2ZY&feature=youtu.be)
+
+### 6. Is Contrail Security really working as Stateful inspection firewall?
+
+#### Answer:
+A flow is composed of a 5-tuple. State of a flow is maintained in a vRouter. Some level of statefulness is implemented at the vRouter (for example, we change the state according to TCP flags), but not full statefulness (for example, we don’t look at TCP sequence numbers). All of this is true for Contrail Networking and does not change with Contrail Security TODAY (5.0.2).
+ 
+Contrail Security in 5.0.1 introduces other features, such as (but not only) tag-based security and flow visualization based on tags.
+
+### 7. Can we use Contrail Security in a multi-cloud environment?
+
+#### Answer:
+Absolutely! With a single Contrail controller, you can manage/secure multiple applications spread across multiple clouds (Azure, AWS, GCP etc).
+[Quick Demo](https://www.youtube.com/watch?v=BJg2hZgKUEM&feature=youtu.be)
 
 ## Configuration Questions
 
@@ -26,6 +44,7 @@ There is a configuration option available for ‘flow aging ‘ at Global Config
 
 #### Answer:
 [Enable Session Export Rate](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-OpenStack-and-Bare-Metal-Server#step-7-enable-session-export-rate)
+
 
 ### 2. Is there 3 tier application example that we can use both for Kubernetes and OpenStack environment?
 
