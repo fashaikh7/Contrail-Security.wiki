@@ -175,11 +175,14 @@ systemctl stop firewalld; systemctl disable firewalld
   "kubeadm join 192.168.1.3:6443 --token 0smq4g.7pmg2jqc8arl1uz7 --discovery-token-ca-cert-hash sha256:d92ac0785b1435666d726f4bc54fde58693f87cf91371d9fd553da4a40813650"
   ```
 
-## Create Kubernetes Registry in order to download Contrail containers from hub.juniper.net
+## Creating Kubernetes Registry (optional)
+
+This is needed in order to download Contrail containers from hub.juniper.net.
 
   '''
-  kubectl create secret docker-registry contrail-registry --docker-server=hub.juniper.net/contrail --docker-username=JNPR-Customer200 --docker-password=FSg0vLW^7oM#GZy8Ju*f --docker-email=fshaikh@juniper.net -n kube-system
+  kubectl create secret docker-registry contrail-registry --docker-server=hub.juniper.net/contrail --docker-username=<your username> --docker-password=<your password> --docker-email=fshaikh@juniper.net -n kube-system
   '''
+
 
 ## Validate Kubernetes 
 
