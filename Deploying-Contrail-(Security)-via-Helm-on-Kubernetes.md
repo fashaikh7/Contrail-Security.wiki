@@ -183,8 +183,13 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   kubectl create secret docker-registry contrail-registry --docker-server=hub.juniper.net/contrail --docker-username=<your username> --docker-password=<your password> --docker-email=<your-email> -n kube-system
   ```
 
+** In my case, I am pulling GA'ed release from hub.juniper.net. If you don't have the right credentials then you can use open contrail nightly builds.
 
 ## Validate Kubernetes 
+  ```
+  kubectl get nodes
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/kubernetes-nodes-helm.png)
 
 
 
