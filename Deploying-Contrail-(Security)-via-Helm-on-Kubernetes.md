@@ -11,15 +11,8 @@ In this PoC, I'll be covering the entire installation process so sit back, relax
  - 8 core
 ** You could use CentOS 7.5 and kernel: 3.10.0-862.el7.x86_64. This would work as well but for this PoC, I am using Ubuntu.
 
-2. Make sure your ntp service is UP time for all the nodes is synced: Below is an example of ntp.conf
-
-driftfile /var/lib/ntp/drift
-server ntp.juniper.net
-#server 127.127.1.0  iburst maxpoll 9
-restrict 127.0.0.1
-restrict -6 ::1
-includefile /etc/ntp/crypto/pw
-keys /etc/ntp/keys 
+2. Make sure your ntp service is UP and time for all the nodes is in sync. 
+![Example of ntp.conf](https://github.com/fashaikh7/Contrail-Security/blob/master/ntp.conf)
 
 
 # Demo Topology
