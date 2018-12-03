@@ -179,11 +179,9 @@ systemctl stop firewalld; systemctl disable firewalld
 
 This is needed in order to download Contrail containers from hub.juniper.net.
 
-  '''
-
+  ```
   kubectl create secret docker-registry contrail-registry --docker-server=hub.juniper.net/contrail --docker-username=<your username> --docker-password=<your password> --docker-email=<your-email> -n kube-system
-  
-  '''
+  ```
 
 
 ## Validate Kubernetes 
