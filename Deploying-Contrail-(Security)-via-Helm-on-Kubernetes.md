@@ -20,3 +20,23 @@ In this PoC, I'll be covering the entire installation process so sit back, relax
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-Topology.png)
 
 
+# Intent
+To deploy Contrail via HELM on top of Kubernetes and then bring up a real world application (3 tier-app) and show case Contrail Security. We'll do the following:
+
+1. Install Kubernetes
+2. Install Helm 
+3. Deploy Contrail-CNI via Helm
+4. Deploy Contrail-Web-UI via Helm
+5. Deploy 3 tier Application via Helm
+6. Validate 3-tier application
+6. Contrail visualization 
+
+
+
+
+
+
+
+
+
+
