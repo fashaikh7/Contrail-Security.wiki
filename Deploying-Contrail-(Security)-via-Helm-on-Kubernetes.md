@@ -190,7 +190,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 ![](https://github.com/fashaikh7/Images/blob/master/kubernetes-nodes-helm.png)
 
 
-# 1. Install Helm on master node
+# 2. Installing Helm on master node
 
   1. Install Helm
   ```
@@ -200,7 +200,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   ``` 
 
   2. Run Helm with host networking
-  We'll run Helm with host networking. This means tiller will run on host networking and not overlay networking. 
+  We'll run Helm with host networking. This means tiller will run with host networking and not overlay networking. 
   This gives us the ability to deploy contrail repeatedly.
   ```
   helm init --node-selectors="app=helm" --net-host
@@ -210,7 +210,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   kubectl label nodes contrail-node7 app=helm
   ```
   4. Set correct permissions (Optional)
-  If your using helm "v2.11.0", then you might encounter permission 
+  If your using helm "v2.11.0", then you might encounter permissions issue. Below is how to get pass it:
   ```
   kubectl create serviceaccount --namespace kube-system tiller
   kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube- 
