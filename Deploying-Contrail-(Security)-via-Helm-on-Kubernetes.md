@@ -33,11 +33,9 @@ To deploy Contrail via HELM on top of Kubernetes and then bring up a real world 
 
 
 
-# 1. Install Kubernetes
+# 1. Install Kubernetes on Ubuntu-16.04 hosts
 
-Please refer to canonical documentation from Kubernetes community  [here](https://kubernetes.io/docs/setup/)
-
-# Installing Kuberntes on Ubuntu-16.04 hosts
+Please refer to the following procedure to install Kubernetes on CentOS 7.5 hosts [here](https://github.com/fashaikh7/Contrail-Security/wiki/Installing-Kubernetes-on-CentOS-hosts)
 
 ## Installing Kubernetes on Master node
 
@@ -185,11 +183,13 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 
 ** In my case, I am pulling GA'ed release from hub.juniper.net. If you don't have the right credentials then you can use open contrail nightly builds.
 
-## Validate Kubernetes 
+## Validate Kubernetes is "UP" 
   ```
   kubectl get nodes
   ```
 ![](https://github.com/fashaikh7/Images/blob/master/kubernetes-nodes-helm.png)
+
+
 
 
 
