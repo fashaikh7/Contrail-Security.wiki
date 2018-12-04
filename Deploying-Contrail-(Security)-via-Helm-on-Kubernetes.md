@@ -252,5 +252,13 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   #Kubernetes Service Subnet.
   k8ServiceSubnet: "10.0.0.0/24"
   ```
-  ** You can more parameterize based on your requirement. Since this is a simple installation procedure, most things are defaults
+  ** You can parameterize based on your requirement. Since this is a simple installation procedure, most things are defaults
+
+  3. Validate pods in kube-system namespace
+  ```
+  kubectl get pods -n kube-system -o wide
+  ```
+  [](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-1.png)
+
+  ** It's ok at this point for coredns and kubernestes-dashboard to be in "ContainerCreating", as they require an overlay IP and so far we have not brought up contrail-cni
  
