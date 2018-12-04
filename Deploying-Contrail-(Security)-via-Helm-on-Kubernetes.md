@@ -201,6 +201,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   ``` 
 
   2. Run Helm with host networking
+  
   We'll run Helm with host networking. This means tiller will run with host networking and not overlay networking. 
   This gives us the ability to deploy contrail repeatedly.
   ```
