@@ -127,7 +127,7 @@ You find Configure>Global Policies >*Select APS(K8s) >Drop down. FW Policies sho
 #### Answer:
 [Setting Kubernetes Dashboard](https://github.com/fashaikh7/Contrail-Security/wiki/Demo-Guidelines#setting-up-k8s-dashboard)
 
-### 10. How can we see all policies/FW rules applied on a vrouter port? 
+### 10. How can we see all policies/FW rules applied on the VMI/Tap interface? 
 
 #### Answer:
 You can get this information from the web-ui.
