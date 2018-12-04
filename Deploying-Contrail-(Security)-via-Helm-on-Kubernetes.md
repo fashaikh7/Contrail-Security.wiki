@@ -267,6 +267,10 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   helm install ./contrail-cni/
   ```
   ** It'll take around 3-4 minutes for containers to be downloaded on to your machine and contrail-cni to come up.
+  ```
+  helm list
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-1.png)
  
   5. Validate contrail-cni
   ```
