@@ -324,7 +324,7 @@ We'll deploy a 3 tier-app which I have used in all my other PoCs for Contrail Se
 
   3. Validate 3 tier-app by accessing web front-end
 
-    a. Get the service IP of the web front-end
+  a. Get the service IP of the web front-end
 
 Run the following command
 
@@ -335,12 +335,12 @@ kubectl get pods --show-labels -o wide || true && kubectl get service --all-name
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-4.png)
 
 
-    b. Access the web page via ingress IP
+  b. Access the web page via ingress IP
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-redmine-ingress.png)
 
 
-    c. Enabling session export rate 
+  c. Enabling session export rate 
 Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
 
       1. Go to Configure> Forwarding Options> Edit
@@ -348,10 +348,10 @@ Contrail security visualization relies on session statistics which by default ar
 ![](https://github.com/fashaikh7/Images/blob/master/SetSessionExportRate.png)
 
   4. Validate traffic Visualization
-![Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-8-validation-of-traffic-via-visualization)
+[Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-8-validation-of-traffic-via-visualization)
 
   5. Filtering and capturing relevant data
-![Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-9-filtering-and-capturing-relevant-data)
+[Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-9-filtering-and-capturing-relevant-data)
 
 
 
