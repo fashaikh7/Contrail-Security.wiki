@@ -132,7 +132,7 @@ You find Configure>Global Policies >*Select APS(K8s) >Drop down. FW Policies sho
 #### Answer:
 You can get this information from the web-ui.
 1. Monitor> Virtual Routers> Interface > <choose the tap interface>
-2. Expand the tap interface and here you’ll see all the policy_set_acl_list
+2. Expand the tap interface and here you’ll see policy_set_acl_list
 
    a. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-6.png
 
