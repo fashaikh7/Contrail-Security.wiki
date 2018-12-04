@@ -258,7 +258,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   ```
   kubectl get pods -n kube-system -o wide
   ```
-  [](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-1.png)
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-1.png)
 
   ** It's ok at this point for coredns and kubernestes-dashboard to be in "ContainerCreating", as they require an overlay IP and so far we have not brought up contrail-cni
  
