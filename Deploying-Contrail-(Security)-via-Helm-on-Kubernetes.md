@@ -233,3 +233,11 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   helm list
   ```
 
+# 3. Deploy Contrail-CNI via Helm
+
+  1. Git clone repo
+  ```
+  git clone https://github.com/fashaikh7/Contrail-Helm
+  cd Contrail-Helm/contrail-helm
+  ```
+  2. Edit "contrail-cni/values.yaml" based on your IP address 
