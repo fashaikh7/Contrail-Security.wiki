@@ -233,9 +233,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 
 ** Make sure, tiller is running on the host network.
 
-  ```
-  helm list
-  ```
+
 
 # 3. Deploy Contrail-CNI via Helm
 
