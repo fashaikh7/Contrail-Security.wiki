@@ -149,4 +149,4 @@ Same information is available via introspect port as well
 
 #### Answer:
 Below link would be helpful:
-![Configure alarms based on the user-visible entities (UVE) data](https://www.juniper.net/documentation/en_US/contrail5.0/topics/concept/analytics-user-alarms-log-statistics.html)
+[Configure alarms based on the user-visible entities (UVE) data](https://www.juniper.net/documentation/en_US/contrail5.0/topics/concept/analytics-user-alarms-log-statistics.html)
