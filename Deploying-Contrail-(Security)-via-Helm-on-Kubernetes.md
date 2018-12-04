@@ -287,10 +287,9 @@ In contrail release 5.0.2, we could ONLY separate contrail-webui from the rest o
 
   ```
   helm install ./contrail-web-ui/
-  ```
-  ```
   helm list
   '''
+
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-2.png)
 
 
