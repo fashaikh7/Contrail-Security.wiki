@@ -226,6 +226,7 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 
 ## Validate Helm is "UP
   ```
+  helm list
   kubectl get pods -n kube-system -o wide | grep tiller
   ```
 
