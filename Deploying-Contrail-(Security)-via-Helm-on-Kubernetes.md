@@ -322,8 +322,28 @@ We'll deploy a 3 tier-app which I have used in all my other PoCs for Contrail Se
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-4.png)
 
 
+  3. Validate 3 tier-app by accessing web front-end
+
+  a. Get the service IP of the web front-end
+
+Run the following command
+
+```
+kubectl get pods --show-labels -o wide || true && kubectl get service --all-namespaces || true && kubectl get netpol --all-namespaces
+```
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-4.png)
 
 
+  b. Access the web page via ingress IP
 
- 
- 
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-redmine-ingress.png)
+
+
+  c. Enabling session export rate 
+Contrail security visualization relies on session statistics which by default are disabled. The knob can be enabled by the following step:
+
+  1. Go to Configure> Forwarding Options> Edit
+  2. Set "Session Export Rate/secs" to "-1"
+![](https://github.com/fashaikh7/Images/blob/master/SetSessionExportRate.png)
+
