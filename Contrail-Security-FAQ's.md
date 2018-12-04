@@ -144,11 +144,11 @@ Same information is available via introspect port as well
  
 1. Once you find the tap interface on the vRouter:
 
-   a. http://<vRouter-IP>:8085/Snh_ItfReq?x=<tap-interface-ID>
+   a. http://vRouter-IP:8085/Snh_ItfReq?x=<tap-interface-ID>
    
    b. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-4.png
 
-2. http://<vRouter-IP>:8085/Snh_AclReq?uuid=
+2. http://vRouter-IP:8085/Snh_AclReq?uuid=
    
    a. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-3.png
 
