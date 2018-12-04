@@ -133,13 +133,17 @@ You find Configure>Global Policies >*Select APS(K8s) >Drop down. FW Policies sho
 You can get this information from the web-ui.
 1. Monitor> Virtual Routers> Interface > <choose the tap interface>
 2. Expand the tap interface and here you’ll see all the policy_set_acl_list
+
    a. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-6.png
+
 3. You can look at the details of these ACL by going to Monitor> Virtual Routers> ACL
+
    b. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-1.png
               
 Same information is available via introspect port as well
  
 1. Once you find the tap interface on the vRouter:
+
    a. http://<vRouter-IP>:8085/Snh_ItfReq?x=<tap-interface-ID>
    
    b. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-4.png
