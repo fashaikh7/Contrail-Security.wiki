@@ -315,6 +315,13 @@ We'll deploy a 3 tier-app which I have used in all my other PoCs for Contrail Se
   ```
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-3.png)
 
+  2. Validate 3 tier-app
+  ```
+  kubectl get pods --show-labels -o wide || true && kubectl get service --all-namespaces || true && kubectl get netpol --all-namespaces || true && kubectl get ingress
+  ```
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-4.png)
+
 
 
 
