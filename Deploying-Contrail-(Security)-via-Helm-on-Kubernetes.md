@@ -221,7 +221,6 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   system:tiller
   kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec": 
   {"serviceAccount":"tiller"}}}}'      
-  helm init --service-account tiller --upgrade
   ```
 
 ## Validate Helm is "UP
