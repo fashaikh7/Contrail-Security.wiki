@@ -244,3 +244,13 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   cd Contrail-Helm/contrail-helm
   ```
   2. Edit "contrail-cni/values.yaml" based on your IP address 
+  ```
+  #Kubernetes Master Node IP - This is where Kubernetes Api runs
+  masternode: "10.102.44.41"
+  #Kubernetes Api port. By default it's "6443". Please change if needed
+  k8ApiPort: "6443"
+  #Kubernetes Service Subnet.
+  k8ServiceSubnet: "10.0.0.0/24"
+  ```
+  ** You can more parameterize based on your requirement. Since this is a simple installation procedure, most things are defaults
+ 
