@@ -303,7 +303,7 @@ In contrail release 5.0.2, we could ONLY separate contrail-webui from the rest o
 
 ** If your contrail-webui IP is on control data network or if your running this PoC on AWS, then you can use the below procedure to access the webui
 
-[Accessing webui via foxy proxy](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-6-accessing-contrail-web-ui-from-firefox-local-browser)
+[Accessing webui via Firefox proxy](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-6-accessing-contrail-web-ui-from-firefox-local-browser)
 
 
 
