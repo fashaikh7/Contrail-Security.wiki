@@ -208,8 +208,10 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   helm init --node-selectors="app=helm" --net-host
   ```
   3. Label the master node 
+  
   ```
-  kubectl label nodes contrail-node7 app=helm
+  kubectl get nodes    //Get the name of the master node
+  kubectl label nodes <name of master-node> app=helm
   ```
   4. Set correct permissions (Optional)
   If your using helm "v2.11.0", then you might encounter permissions issue. Below is how to get pass it:
