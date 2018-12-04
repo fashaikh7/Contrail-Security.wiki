@@ -228,3 +228,8 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 ![](https://github.com/fashaikh7/Images/blob/master/tiller-validation.png)
 
 ** Make sure, tiller is running on the host network.
+
+  ```
+  helm list
+  ```
+
