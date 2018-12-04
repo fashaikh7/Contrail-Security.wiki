@@ -126,3 +126,27 @@ You find Configure>Global Policies >*Select APS(K8s) >Drop down. FW Policies sho
 
 #### Answer:
 [Setting Kubernetes Dashboard](https://github.com/fashaikh7/Contrail-Security/wiki/Demo-Guidelines#setting-up-k8s-dashboard)
+
+### 10. How can we see all policies/FW rules applied on a vrouter port? 
+
+#### Answer:
+You can get this information from the web-ui.
+1. Monitor> Virtual Routers> Interface > <choose the tap interface>
+2. Expand the tap interface and here you’ll see all the policy_set_acl_list
+   a. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-6.png
+3. You can look at the details of these ACL by going to Monitor> Virtual Routers> ACL
+   b. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-1.png
+              
+Same information is available via introspect port as well
+ 
+1. Once you find the tap interface on the vRouter:
+   a. Example: http://<vRouter-IP>:8085/Snh_ItfReq?x=<tap-interface-ID>
+   b. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-4.png
+2. http://<vRouter-IP>:8085/Snh_AclReq?uuid=
+   a. Example: https://github.com/fashaikh7/Images/blob/master/Policy_mapping-3.png
+
+### 11. How to create an alarm based on a FW rule being hit.
+
+#### Answer:
+Below link would be helpful:
+![Configure alarms based on the user-visible entities (UVE) data](https://www.juniper.net/documentation/en_US/contrail5.0/topics/concept/analytics-user-alarms-log-statistics.html)
