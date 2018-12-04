@@ -220,5 +220,11 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   helm init --service-account tiller --upgrade
   ```
 
+## Validate Helm is "UP
+  ```
+  kubectl get pods -n kube-system -o wide | grep tiller
+  ```
 
+![](https://github.com/fashaikh7/Images/blob/master/tiller-validation.png)
 
+** Make sure, tiller is running on the host network.
