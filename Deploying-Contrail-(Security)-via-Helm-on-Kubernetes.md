@@ -283,14 +283,20 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 
 # 4. Deploy Contrail-Webui via Helm
 
-In contrail release 5.0.2, we could ONLY separate contrail-webui from the rest of contrail services. I choose to make contrail-webui a separate deployment as some users or customer might not be interested in web-ui.
-
+In contrail release 5.0.2, we could ONLY separate contrail-webui from the rest of contrail services. I choose to make contrail-webui a separate deployment as some users or customers might not be interested in web-ui.
+  1. Deploy contrail-web-ui
   ```
   helm install ./contrail-web-ui/
   helm list
   ```
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-2.png)
+
+  2. Validate web-ui is "UP"
+  ```
+  kubectl get pods -n kube-system -o wide | grep contrail-controller-web
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-3.png)
 
 
 
