@@ -261,4 +261,19 @@ This is needed in order to download Contrail containers from hub.juniper.net.
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-1.png)
 
   ** It's ok at this point for coredns and kubernestes-dashboard to be in "ContainerCreating", as they require an overlay IP and so far we have not brought up contrail-cni
+
+  4. Deploy contrail-cni (config, control, analytics, vRouter) helm chart
+  ```
+  helm install ./contrail-cni/
+  ```
+  ** It'll take around 3-4 minutes for containers to be downloaded on to your machine and contrail-cni to come up.
+ 
+  5. Validate contrail-cni
+  ```
+  kubectl get pods -n kube-system -o wide
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-kube-system-output-2.png)
+
+ ** Coredns and kubenetes-dashboard should not get overlay IP addresses
+  
  
