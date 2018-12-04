@@ -306,6 +306,14 @@ In contrail release 5.0.2, we could ONLY separate contrail-webui from the rest o
 [Accessing webui via Firefox proxy](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-6-accessing-contrail-web-ui-from-firefox-local-browser)
 
 
+# 5. Deploy 3 tier-app via Helm
+We'll deploy a 3 tier-app which I have used in all my other PoCs for Contrail Security. However, as you'll see we'll have some fun with it (upgrade, scale, version control etc..) because we are using Helm to deploy it.
+
+  1. Deploy 3 tier-app
+  ```
+  helm install ./3-tier-app/
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-3.png)
 
 
 
