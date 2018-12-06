@@ -29,8 +29,7 @@ To deploy Contrail via HELM on top of Kubernetes and then bring up a real world 
 3. Deploy Contrail-CNI via Helm
 4. Deploy Contrail-Web-UI via Helm
 5. Deploy 3 tier Application via Helm
-6. Validate 3-tier application
-6. Contrail visualization 
+6. Application backend scaling, rollback & version control via Helm
 
 
 
