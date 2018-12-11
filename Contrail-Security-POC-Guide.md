@@ -36,7 +36,11 @@ Contrail Security was GA'ed in release 4.1. It is recommended to use latest Cont
 
 5) [Contrail Security with Kubernetes on AWS](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS)
 
-    Use Case: Visualization, K8’s standalone mode, K8’s network policy integration
+    Use Case: Visualization, K8’s standalone mode, K8’s network policy integration, AWS
+
+6) [Contrail Security via Helm on Kubernetes](https://github.com/fashaikh7/Contrail-Security/wiki/Deploying-Contrail-(Security)-via-Helm-on-Kubernetes)
+
+    Use Case: Visualization, K8’s standalone mode, K8’s network policy integration, Helm
 
 ## Contrail release 5.1**
 6) [Contrail Security Integration with SDSN - Junipers Cyber Security Platform]()
