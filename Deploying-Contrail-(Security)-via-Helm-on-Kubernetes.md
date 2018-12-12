@@ -353,8 +353,8 @@ Contrail security visualization relies on session statistics which by default ar
 [Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-9-filtering-and-capturing-relevant-data)
 
 
-# 5. Scale, Version control and Rollback
-In this section we'll scale the 3 tier application followed by a rollback. We'll deploy another nginx application and show case version control.
+# 5. Scale, Version control (Rollback) and Upgrade
+In this section we'll scale the 3 tier application followed by a rollback. We'll deploy another nginx application and demonstrate upgrade.
 
   1. Get helm deployment name
   ```
@@ -395,6 +395,33 @@ In this section we'll scale the 3 tier application followed by a rollback. We'll
   helm rollback rousing-guppy 1
   ```
  ![](https://github.com/fashaikh7/Images/blob/master/Policy_mapping-8.png)
+
+  6. Deploy nginx application
+  ```
+  helm install ./nginx-with-labels/
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-5.png)
+
+  7. Check existing nginx version
+  ```
+  kubectl exec -it nginx-79964696b8-lkh8l -- nginx -v   // Get the nginx pod name by "kubectl get pods"
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-6.png)
+
+  8. Upgrade to nginx version from "1.11" to "1.12"
+  ```
+  helm upgrade --set scale=3,tag="1.12" clunky-mandrill ./nginx-with-labels/
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-7.png)
+
+  9. Check upgraded version
+  ```
+  kubectl exec -it nginx-7d5f555d75-wqct5 -- nginx -v // Get the nginx pod name by "kubectl get pods"
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-8.png)  
+
+
+
   
  
 
