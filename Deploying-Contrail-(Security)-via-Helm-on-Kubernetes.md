@@ -421,6 +421,24 @@ In this section we'll scale the 3 tier application followed by a rollback. We'll
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-8.png)  
 
 
+# 7. Tearing down the setup and rebuilding procedure
+
+  1. Delete all deployments
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-9.png)
+  ```
+  helm delete clunky-mandrill
+  helm delete rousing-guppy
+  helm delete errant-alligator
+  helm delete opulent-puma
+  ```
+
+  2. Delete all Contrail configuration data
+  ```
+  cd /var/lib/contrail
+  rm -rf *
+  ``` 
+Execute the above on all Contrail nodes
+
 
   
  
