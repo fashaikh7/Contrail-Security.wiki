@@ -353,7 +353,7 @@ Contrail security visualization relies on session statistics which by default ar
 [Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-9-filtering-and-capturing-relevant-data)
 
 
-# 5. Scale, Version control (Rollback) and Upgrade
+# 6. Scale, Version control (Rollback) and Upgrade
 In this section we'll scale the 3 tier application followed by a rollback. We'll deploy another nginx application and demonstrate upgrade.
 
   1. Get helm deployment name
