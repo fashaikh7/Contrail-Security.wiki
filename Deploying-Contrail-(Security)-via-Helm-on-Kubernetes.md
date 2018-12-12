@@ -373,24 +373,28 @@ In this section we'll scale the 3 tier application followed by a rollback. We'll
   ```
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-scale-1.png)
 
-  4. Hit ingress IP and validate via Contrail Security visualization backend request being load balanced
-Hit the ingress IP "multiple" times as shown in step 5-b above
+  4. Hit ingress IP and validate via Contrail Security visualization that backend requests are being load balanced
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-redmine-ingress.png)
 
   a. Contrail Security Visualization for web to app traffic
 
 ![](https://github.com/fashaikh7/Images/blob/master/Policy_mapping-5.png)
-![](https://github.com/fashaikh7/Images/blob/master/Policy_mapping-7.png
+
+![](https://github.com/fashaikh7/Images/blob/master/Policy_mapping-7.png)
 
 
-  6. Roll back to revision '1' with only 1 backend replica
+  5. Roll back to revision '1' with only 1 backend replica
   ```
   helm list // get revision number
   ```
+
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-4.png)
 
- 
+  ```
+  helm rollback rousing-guppy 1
+  ```
+ ![](https://github.com/fashaikh7/Images/blob/master/Policy_mapping-8.png)
   
  
 
