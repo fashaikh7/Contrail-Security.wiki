@@ -353,7 +353,20 @@ Contrail security visualization relies on session statistics which by default ar
 [Follow Steps here](https://github.com/fashaikh7/Contrail-Security/wiki/Contrail-Security-with-Kubernetes-on-AWS#step-9-filtering-and-capturing-relevant-data)
 
 
-# 5. Upgrade, Version control and Rollback
+# 5. Scale, Version control and Rollback
+In this section we'll scale the 3 tier application followed by a rollback. We'll deploy another nginx application and show case version control.
+
+  1. Get helm deployment name
+  ```
+  helm list
+  ```
+  2. Scale application backend to 3 replicas instead to 1
+  ```
+  helm upgrade --set scale=3 rousing-guppy ./3-tier-app/
+  ```
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-scale.png)
+  3. 
+
 
 
 
