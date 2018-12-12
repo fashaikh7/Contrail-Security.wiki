@@ -402,6 +402,10 @@ In this section we'll scale the 3 tier application followed by a rollback. We'll
   ```
 ![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-5.png)
 
+  Hit the ingress and validate nginx is "UP"
+
+![](https://github.com/fashaikh7/Images/blob/master/CS-Helm-list-10.png)
+
   7. Check existing nginx version
   ```
   kubectl exec -it nginx-79964696b8-lkh8l -- nginx -v   // Get the nginx pod name by "kubectl get pods"
