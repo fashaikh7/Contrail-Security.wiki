@@ -63,7 +63,7 @@ sudo apt-get update
 ```
 4. Install Kubernetes components
 ```
-sudo apt-get install -y kubectl kubelet kubeadm
+sudo apt-get install -qy kubelet=1.11.0-00 kubectl=1.11.0-00 kubeadm=1.11.0-00
 ```
 5. Config kubeadm if NodePort service is needed.(OPTIONAL)
 
@@ -221,6 +221,21 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec": 
   {"serviceAccount":"tiller"}}}}'      
   ```
+  5. Update toleration 
+  ```
+  kubectl edit deploy tiller-deploy -n kube-system
+  ```
+  Add the following after line 91
+  ```
+      tolerations:
+      - effect: NoSchedule
+        key: node-role.kubernetes.io/master
+        operator: Exists
+      - effect: NoSchedule
+        key: node.kubernetes.io/not-ready
+        operator: Exists
+   ```
+   Save and exit
 
 ## Validate Helm is "UP
   ```
