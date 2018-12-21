@@ -158,7 +158,7 @@ systemctl stop firewalld; systemctl disable firewalld
   ```
   4. Install Kubernetes components
   ```
-  sudo apt-get install -y kubectl kubelet kubeadm
+  sudo apt-get install -qy kubelet=1.11.0-00 kubectl=1.11.0-00 kubeadm=1.11.0-00
   ```
   5. Disable firewalld
   ```
