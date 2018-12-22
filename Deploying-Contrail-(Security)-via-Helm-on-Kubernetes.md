@@ -216,10 +216,8 @@ This is needed in order to download Contrail containers from hub.juniper.net.
   If your using helm "v2.11.0", then you might encounter permissions issue. Below is how to get pass it:
   ```
   kubectl create serviceaccount --namespace kube-system tiller
-  kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube- 
-  system:tiller
-  kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec": 
-  {"serviceAccount":"tiller"}}}}'      
+  kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube-system:tiller
+  kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec":{"serviceAccount":"tiller"}}}}'      
   ```
   5. Update toleration 
   ```
