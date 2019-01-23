@@ -178,9 +178,9 @@ Tags created on Contrail:
 
 2. Apply policies such that web>app and app>db
 
-   kubectl create -f [webtoapp.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
+   kubectl create -f [policy-web-to-app.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-web-to-app.yml)
 
-   kubectl create -f [apptodb.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
+   kubectl create -f [policy-app-to-db.yml](https://raw.githubusercontent.com/fashaikh7/Contrail-Security/master/policy-app-to-db.yml)
 
 ![](https://github.com/fashaikh7/Images/blob/master/CS-AWS-netpol.png)
 
